@@ -1,0 +1,82 @@
+# SPDX-FileCopyrightText: Copyright (c) 2020-2024 NVIDIA CORPORATION & AFFILIATES. All rights reserved.
+# SPDX-License-Identifier: LicenseRef-NvidiaProprietary
+#
+# NVIDIA CORPORATION, its affiliates and licensors retain all intellectual
+# property and proprietary rights in and to this material, related
+# documentation and any modifications thereto. Any use, reproduction,
+# disclosure or distribution of this material and related documentation
+# without an express license agreement from NVIDIA CORPORATION or
+# its affiliates is strictly prohibited.
+
+ACTION=="remove" GOTO="REDACTED_end"
+
+# root only devices
+KERNEL=="knvrm" OWNER="root" GROUP="root" MODE="0660"
+KERNEL=="knvmap" OWNER="root" GROUP="root" MODE="0660"
+
+# display devices
+DEVPATH=="/module/REDACTED", ACTION=="add", RUN+="/bin/mknod -m 666 /dev/REDACTEDctl c 195 255"
+DEVPATH=="/module/REDACTED", ACTION=="add", RUN+="/bin/mknod -m 666 /dev/REDACTED0 c 195 0"
+DEVPATH=="/module/REDACTED_modeset", ACTION=="add", RUN+="/bin/mknod -m 666 /dev/REDACTED-modeset c 195 254"
+
+# Populate v4l2 decoder/encoder device node for upstream linux on Tegra platforms
+KERNEL=="15480000.nvdec", DRIVER=="tegra-nvdec", ACTION=="bind", RUN+="/bin/mknod -m 666 /dev/v4l2-nvdec c 1 3"
+KERNEL=="154c0000.nvenc", DRIVER=="tegra-nvenc", ACTION=="bind", RUN+="/bin/mknod -m 666 /dev/v4l2-nvenc c 1 3"
+
+# graphics devices
+KERNEL=="nvmap" OWNER="root" GROUP="video" MODE="0660"
+SUBSYSTEM=="dma_heap" KERNEL=="system_heap" OWNER="root" GROUP="video" MODE="0660"
+SUBSYSTEM=="dma_heap" KERNEL=="system" OWNER="root" GROUP="video" MODE="0660"
+SUBSYSTEM=="host1x" OWNER="root" GROUP="video" MODE="0660"
+KERNEL=="nvram" OWNER="root" GROUP="video" MODE="0660"
+KERNEL=="nvhdcp*" OWNER="root" GROUP="video" MODE="0660"
+KERNEL=="nvhost*" OWNER="root" GROUP="video" MODE="0660"
+KERNEL=="nvhost-ctxsw-gpu" OWNER="root" GROUP="debug" MODE="0660"
+KERNEL=="nvhost-dbg-gpu" OWNER="root" GROUP="debug" MODE="0660"
+KERNEL=="nvhost-prof-ctx-gpu" OWNER="root" GROUP="debug" MODE="0660"
+KERNEL=="nvhost-prof-dev-gpu" OWNER="root" GROUP="debug" MODE="0660"
+KERNEL=="nvhost-prof-gpu" OWNER="root" GROUP="debug" MODE="0660"
+KERNEL=="nvhost-sched-gpu" OWNER="root" GROUP="root" MODE="0660"
+SUBSYSTEM=="REDACTED-gpu-v2-power" KERNEL=="power" OWNER="root" GROUP="video" MODE="0660"
+SUBSYSTEM=="REDACTED-gpu-v2" KERNEL=="as" OWNER="root" GROUP="video" MODE="0660"
+SUBSYSTEM=="REDACTED-gpu-v2" KERNEL=="channel" OWNER="root" GROUP="video" MODE="0660"
+SUBSYSTEM=="REDACTED-gpu-v2" KERNEL=="ctrl" OWNER="root" GROUP="video" MODE="0660"
+SUBSYSTEM=="REDACTED-gpu-v2" KERNEL=="ctxsw" OWNER="root" GROUP="debug" MODE="0660"
+SUBSYSTEM=="REDACTED-gpu-v2" KERNEL=="dbg" OWNER="root" GROUP="debug" MODE="0660"
+SUBSYSTEM=="REDACTED-gpu-v2" KERNEL=="prof" OWNER="root" GROUP="debug" MODE="0660"
+SUBSYSTEM=="REDACTED-gpu-v2" KERNEL=="prof-ctx" OWNER="root" GROUP="debug" MODE="0660"
+SUBSYSTEM=="REDACTED-gpu-v2" KERNEL=="prof-dev" OWNER="root" GROUP="debug" MODE="0660"
+SUBSYSTEM=="REDACTED-gpu-v2" KERNEL=="sched" OWNER="root" GROUP="root" MODE="0660"
+SUBSYSTEM=="REDACTED-gpu-v2" KERNEL=="tsg" OWNER="root" GROUP="video" MODE="0660"
+SUBSYSTEM=="REDACTED-gpu-v2" KERNEL=="nvsched" OWNER="root" GROUP="video" MODE="0640"
+SUBSYSTEM=="REDACTED-pci-gpu-v2-power" KERNEL=="power" OWNER="root" GROUP="video" MODE="0660"
+SUBSYSTEM=="REDACTED-pci-gpu-v2" KERNEL=="as" OWNER="root" GROUP="video" MODE="0660"
+SUBSYSTEM=="REDACTED-pci-gpu-v2" KERNEL=="channel" OWNER="root" GROUP="video" MODE="0660"
+SUBSYSTEM=="REDACTED-pci-gpu-v2" KERNEL=="ctrl" OWNER="root" GROUP="video" MODE="0660"
+SUBSYSTEM=="REDACTED-pci-gpu-v2" KERNEL=="ctxsw" OWNER="root" GROUP="debug" MODE="0660"
+SUBSYSTEM=="REDACTED-pci-gpu-v2" KERNEL=="dbg" OWNER="root" GROUP="debug" MODE="0660"
+SUBSYSTEM=="REDACTED-pci-gpu-v2" KERNEL=="prof" OWNER="root" GROUP="debug" MODE="0660"
+SUBSYSTEM=="REDACTED-pci-gpu-v2" KERNEL=="prof-ctx" OWNER="root" GROUP="debug" MODE="0660"
+SUBSYSTEM=="REDACTED-pci-gpu-v2" KERNEL=="prof-dev" OWNER="root" GROUP="debug" MODE="0660"
+SUBSYSTEM=="REDACTED-pci-gpu-v2" KERNEL=="sched" OWNER="root" GROUP="root" MODE="0660"
+SUBSYSTEM=="REDACTED-pci-gpu-v2" KERNEL=="tsg" OWNER="root" GROUP="video" MODE="0660"
+SUBSYSTEM=="REDACTED-pci-gpu-v2" KERNEL=="nvsched" OWNER="root" GROUP="video" MODE="0640"
+KERNEL=="tegra_camera_ctrl" OWNER="root" GROUP="video" MODE="0660"
+KERNEL=="tegra_cec" OWNER="root" GROUP="video" MODE="0660"
+KERNEL=="tegra_dc*" OWNER="root" GROUP="video" MODE="0660"
+KERNEL=="tegra_mipi_cal" OWNER="root" GROUP="video" MODE="0660"
+KERNEL=="tegra-vi*" OWNER="root" GROUP="video" MODE="0660"
+
+KERNEL=="tegra-soc-hwpm" OWNER="root" GROUP="debug" MODE="0660"
+
+# camera and related devices
+KERNEL=="ov*" OWNER="root" GROUP="video" MODE="0660"
+KERNEL=="camera*" OWNER="root" GROUP="video" MODE="0660"
+KERNEL=="imx*" OWNER="root" GROUP="video" MODE="0660"
+KERNEL=="mipi-cal" OWNER="root" GROUP="video" MODE="0660"
+KERNEL=="ar*" OWNER="root" GROUP="video" MODE="0660"
+KERNEL=="camchar*" OWNER="root" GROUP="video" MODE="0660"
+KERNEL=="capture-*" OWNER="root" GROUP="video" MODE="0660"
+KERNEL=="cdi_tsc" OWNER="root" GROUP="video" MODE="0660"
+
+LABEL="REDACTED_end"

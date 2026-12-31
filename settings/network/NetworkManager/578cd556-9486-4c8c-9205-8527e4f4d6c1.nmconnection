@@ -1,0 +1,17 @@
+[connection]
+id=Wired connection 2
+uuid=578cd556-9486-4c8c-9205-8527e4f4d6c1
+type=ethernet
+interface-name=eth0
+timestamp=1767319620
+
+[ethernet]
+
+[ipv4]
+method=auto
+
+[ipv6]
+addr-gen-mode=stable-privacy
+method=auto
+
+[proxy]

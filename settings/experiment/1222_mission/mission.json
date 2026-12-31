@@ -1,0 +1,199 @@
+{
+  "global_bt": "global.xml",
+  "map_name": "room_yw_1208_crop",
+  "metadata": {
+    "behavior_node_count": 0,
+    "completion_condition": "",
+    "description": "Replace the empty paper towel core on the round wooden holder on the slatted worktable.",
+    "mission_flow": {
+      "edges": [
+        {
+          "id": "mission_flow_Waypoint_1_226e2ac4_Waypoint_3_a2784a0c",
+          "source": "Waypoint_1_226e2ac4",
+          "target": "Waypoint_3_a2784a0c"
+        },
+        {
+          "id": "mission_flow_Waypoint_3_a2784a0c_Waypoint_4_cf288f00",
+          "source": "Waypoint_3_a2784a0c",
+          "target": "Waypoint_4_cf288f00",
+          "travel_task": "preload"
+        },
+        {
+          "id": "mission_flow_Waypoint_4_cf288f00_Waypoint_5_8e5f180b",
+          "source": "Waypoint_4_cf288f00",
+          "target": "Waypoint_5_8e5f180b"
+        },
+        {
+          "id": "mission_flow_Waypoint_5_8e5f180b_Waypoint_2_42bd92e5",
+          "source": "Waypoint_5_8e5f180b",
+          "target": "Waypoint_2_42bd92e5",
+          "travel_task": "preload"
+        }
+      ],
+      "nodes": [
+        {
+          "id": "Waypoint_1_226e2ac4",
+          "position": {
+            "x": 520,
+            "y": 72
+          }
+        },
+        {
+          "id": "Waypoint_2_42bd92e5",
+          "position": {
+            "x": 1400,
+            "y": 72
+          }
+        },
+        {
+          "id": "Waypoint_3_a2784a0c",
+          "position": {
+            "x": 740,
+            "y": 72
+          }
+        },
+        {
+          "id": "Waypoint_4_cf288f00",
+          "position": {
+            "x": 960,
+            "y": 72
+          }
+        },
+        {
+          "id": "Waypoint_5_8e5f180b",
+          "position": {
+            "x": 1180,
+            "y": 72
+          }
+        }
+      ]
+    },
+    "post_stop_action": "",
+    "reasoning_mission_id": "37ef7755-c7fe-4c45-8dd2-bbb786484c9c",
+    "source": "mission_canvas",
+    "start_condition": "Start only when a bare, empty paper towel tube is clearly standing upright on the round wooden holder on the right half of the slatted wooden table, near the center of the image. The tube must be narrow from top to bottom with a visible hollow opening and no paper wound around it. The work area must be clear of people and hands. Wait if there is a new, full or partly used roll, any paper remaining, only the holder post, a missing or loose tube, a blocked view, a person or a hand in the work area, or any uncertainty. A hole in the middle of a wide roll is insufficient.",
+    "stop_condition": ""
+  },
+  "mission_name": "1222_mission",
+  "revision": 88,
+  "schema_version": 2,
+  "waypoints": [
+    {
+      "id": "Waypoint_1_226e2ac4",
+      "label": "papercore_1",
+      "local_bt": "locals/waypoint_1_2/main.xml",
+      "local_bt_files": [
+        "locals/waypoint_1_2/main.xml"
+      ],
+      "metadata": {
+        "coordinate_space": "map",
+        "linked_bt_tree": "locals/waypoint_1_2/main.xml",
+        "local_bt": "locals/waypoint_1_2/main.xml",
+        "local_bt_files": [
+          "locals/waypoint_1_2/main.xml"
+        ],
+        "source": "mission_canvas"
+      },
+      "pose": {
+        "frame_id": "map",
+        "x": -2.6766805375208236,
+        "y": 1.8121059482286976,
+        "yaw": -0.3058426074650852
+      }
+    },
+    {
+      "id": "Waypoint_2_42bd92e5",
+      "label": "papertowel_1",
+      "local_bt": "locals/waypoint_2/main.xml",
+      "local_bt_files": [
+        "locals/waypoint_2/main.xml"
+      ],
+      "metadata": {
+        "coordinate_space": "map",
+        "linked_bt_tree": "locals/waypoint_2/main.xml",
+        "local_bt": "locals/waypoint_2/main.xml",
+        "local_bt_files": [
+          "locals/waypoint_2/main.xml"
+        ],
+        "source": "mission_canvas"
+      },
+      "pose": {
+        "frame_id": "map",
+        "x": -2.789159054193475,
+        "y": 1.8257890489434554,
+        "yaw": -0.29615706191289837
+      }
+    },
+    {
+      "id": "Waypoint_3_a2784a0c",
+      "label": "bin_1",
+      "local_bt": "locals/waypoint_3_2/main.xml",
+      "local_bt_files": [
+        "locals/waypoint_3_2/main.xml",
+        "locals/waypoint_3_2/travel.xml"
+      ],
+      "metadata": {
+        "coordinate_space": "map",
+        "linked_bt_tree": "locals/waypoint_3_2/main.xml",
+        "local_bt": "locals/waypoint_3_2/main.xml",
+        "local_bt_files": [
+          "locals/waypoint_3_2/main.xml",
+          "locals/waypoint_3_2/travel.xml"
+        ],
+        "source": "mission_canvas"
+      },
+      "pose": {
+        "frame_id": "map",
+        "x": -0.27283085183703537,
+        "y": 2.184581968088983,
+        "yaw": -0.2986568193566844
+      }
+    },
+    {
+      "id": "Waypoint_4_cf288f00",
+      "label": "basket_1",
+      "local_bt": "locals/waypoint_4/main.xml",
+      "local_bt_files": [
+        "locals/waypoint_4/main.xml"
+      ],
+      "metadata": {
+        "coordinate_space": "map",
+        "linked_bt_tree": "locals/waypoint_4/main.xml",
+        "local_bt": "locals/waypoint_4/main.xml",
+        "local_bt_files": [
+          "locals/waypoint_4/main.xml"
+        ],
+        "source": "mission_canvas"
+      },
+      "pose": {
+        "frame_id": "map",
+        "x": -0.3162645280307993,
+        "y": 1.2514249760183476,
+        "yaw": -0.247975112400168
+      }
+    },
+    {
+      "id": "Waypoint_5_8e5f180b",
+      "label": "papertowel_approach",
+      "local_bt": "locals/waypoint_5/main.xml",
+      "local_bt_files": [
+        "locals/waypoint_5/main.xml"
+      ],
+      "metadata": {
+        "coordinate_space": "map",
+        "linked_bt_tree": "locals/waypoint_5/main.xml",
+        "local_bt": "locals/waypoint_5/main.xml",
+        "local_bt_files": [
+          "locals/waypoint_5/main.xml"
+        ],
+        "source": "mission_canvas"
+      },
+      "pose": {
+        "frame_id": "map",
+        "x": -2.71,
+        "y": 0.42,
+        "yaw": -0.29615706191289837
+      }
+    }
+  ]
+}

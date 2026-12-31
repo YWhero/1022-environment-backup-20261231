@@ -1,0 +1,1 @@
+SUBSYSTEM=="tty", ATTRS{idVendor}=="2f5d", ATTRS{idProduct}=="fffe", ATTRS{serial} =="315738703434", SYMLINK+="leader", MODE="0666"

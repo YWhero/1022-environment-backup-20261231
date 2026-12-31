@@ -1,0 +1,74 @@
+<!-- Single mission goal. A failed path check halts FollowPath before the
+     recovery Wait. Never clear obstacle evidence, spin, or back up here. -->
+<root BTCPP_format="4" main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+    <RecoveryNode number_of_retries="6" name="MissionApproach">
+      <Sequence>
+        <Script code="tracking := false; grace := false; planning := false"/>
+        <PipelineSequence>
+          <ControllerSelector selected_controller="{selected_controller}" default_controller="FollowPath" topic_name="controller_selector"/>
+          <PlannerSelector selected_planner="{selected_planner}" default_planner="GridBased" topic_name="planner_selector"/>
+          <RateController hz="2.0">
+            <ReactiveSequence>
+              <!-- Keep watching for a different destination during planning. -->
+              <Fallback>
+                <Inverter><GlobalUpdatedGoal/></Inverter>
+                <ScriptCondition code="!tracking &amp;&amp; !planning"/>
+              </Fallback>
+              <Sequence>
+                <Script code="planning = true"/>
+                <Fallback>
+                  <ScriptCondition code="!tracking"/>
+                  <IsPathValid path="{path}" server_timeout="150"/>
+                </Fallback>
+                <Fallback>
+                  <Sequence>
+                    <ScriptCondition code="tracking &amp;&amp; grace"/>
+                    <Inverter><PathExpiringTimer path="{path}" seconds="5.0"/></Inverter>
+                  </Sequence>
+                  <Sequence>
+                    <!-- On abort Nav2 clears the output. Keep that separate
+                         from the verified path currently used by FollowPath. -->
+                    <Script code="planned := false"/>
+                    <ComputePathToPose goal="{goal}" path="{candidate}" planner_id="{selected_planner}" error_code_id="{compute_path_error_code}"/>
+                    <Script code="planned = true"/>
+                    <!-- At rest, sample again after one nominal 5 Hz map update.
+                         Never release an unchecked candidate to FollowPath. -->
+                    <IfThenElse>
+                      <ScriptCondition code="tracking"/>
+                      <IsPathValid path="{candidate}" server_timeout="150"/>
+                      <Sequence>
+                        <IsPathValid path="{candidate}" server_timeout="300"/>
+                        <Delay delay_msec="250">
+                          <IsPathValid path="{candidate}" server_timeout="300"/>
+                        </Delay>
+                      </Sequence>
+                    </IfThenElse>
+                    <SetBlackboard output_key="path" value="{candidate}"/>
+                    <Script code="tracking = true; grace = true"/>
+                  </Sequence>
+                  <Sequence>
+                    <ScriptCondition code="tracking &amp;&amp; grace"/>
+                    <!-- One missed refresh is tolerable only on a verified old path. -->
+                    <Fallback>
+                      <ScriptCondition code="planned"/>
+                      <WouldAPlannerRecoveryHelp error_code="{compute_path_error_code}"/>
+                    </Fallback>
+                    <IsPathValid path="{path}" server_timeout="150"/>
+                    <Script code="grace = false"/>
+                  </Sequence>
+                </Fallback>
+                <Script code="planning = false"/>
+              </Sequence>
+            </ReactiveSequence>
+          </RateController>
+          <FollowPath path="{path}" controller_id="{selected_controller}" error_code_id="{follow_path_error_code}"/>
+        </PipelineSequence>
+      </Sequence>
+      <ReactiveFallback>
+        <GoalUpdated/>
+        <Wait wait_duration="1.0"/>
+      </ReactiveFallback>
+    </RecoveryNode>
+  </BehaviorTree>
+</root>

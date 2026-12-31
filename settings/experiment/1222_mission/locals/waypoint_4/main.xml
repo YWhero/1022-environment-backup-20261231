@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4" main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+    <Sequence name="Pick Roll">
+      <SendCommand name="Load Model"
+        target="INFERENCE"
+        command="LOAD"
+        model="groot:n17"
+        policy_path="/workspace/model/groot/GR00T-N1.7-PaperTowelBasket-906-907-912-35k-20261208/checkpoint-16000"
+        task_instruction="Pick up a paper towel roll from the basket using the right gripper, then retreat while holding the roll."
+        inference_mode="robot"
+        action_request_mode="sync"
+        initial_pose_sync="true"
+        initial_pose_sync_duration_s="5"
+        inference_hz="15"
+        control_hz="100"
+        chunk_align_window_s="0.3"
+        acceleration_mode="pytorch"/>
+      <JointControl name="Docking Pose"
+        enable_head="true"
+        head_positions="0.7286408742454724, -2.0694557179012918e-13"
+        enable_arms="true"
+        left_joint_names="arm_l_joint1, arm_l_joint2, arm_l_joint3, arm_l_joint4, arm_l_joint5, arm_l_joint6, arm_l_joint7"
+        left_positions="0.8972709028889518, 0, -0.05366535912618673, -2.56172394731921, 0.022985743368473904, 0.4601702679158816, 0.05745365330268741"
+        right_joint_names="arm_r_joint1, arm_r_joint2, arm_r_joint3, arm_r_joint4, arm_r_joint5, arm_r_joint6, arm_r_joint7"
+        right_positions="0.8972469344391412, 0, 0.053641390676376015, -2.5617359315441153, -0.02299772759337926, 0.46014629946607094, -0.057412282535232735"
+        enable_lift="true"
+        lift_position="-0.12158000000000001"
+        duration="2.0"/>
+      <LidarDock target="basket" name="LiDAR Docking" timeout="60.0"/>
+      <Sequence name="Roll Grasping">
+        <JointControl name="Ready Pose"
+          command_only_gripper="gripper_l_joint1, gripper_r_joint1"
+          enable_head="true"
+          head_positions="0.7286408742454724, -2.0694557179012918e-13"
+          enable_arms="true"
+          left_joint_names="arm_l_joint1, arm_l_joint2, arm_l_joint3, arm_l_joint4, arm_l_joint5, arm_l_joint6, arm_l_joint7, gripper_l_joint1"
+          left_positions="0.6825974821592996, 0.13037638274537414, 0.1288184335076778, -2.211976327681284, 0.07822103595726235, -0.0045779739138462104, -0.6027824245065572, 0.0015339807878856412"
+          right_joint_names="arm_r_joint1, arm_r_joint2, arm_r_joint3, arm_r_joint4, arm_r_joint5, arm_r_joint6, arm_r_joint7, gripper_r_joint1"
+          right_positions="0.6824297030106247, -0.13294100687512045, -0.12706873667149574, -2.245052788420068, -0.0895221600430136, 0.029061745395489686, 0.6027824245065572, 0"
+          enable_lift="true"
+          lift_position="-0.12158000000000001"
+          duration="2.0"/>
+        <SendCommand name="Start Inference"
+          target="INFERENCE"
+          command="RESUME"
+          task_instruction="Pick up a paper towel roll from the basket using the right gripper, then retreat while holding the roll."
+          initial_pose_sync="true"
+          initial_pose_sync_duration_s="5"/>
+        <ArmStateGate name="Check End Pose"
+          left_target_joints=""
+          left_target_positions=""
+          right_target_joints="arm_r_joint1, arm_r_joint2, arm_r_joint3, arm_r_joint4, arm_r_joint5, arm_r_joint6, arm_r_joint7"
+          right_target_positions="0.6825974821592996, -0.1303643985204688, -0.1288184335076778, -2.211988311906189, -0.07822103595726235, -0.0045779739138462104, 0.6027824245065572"
+          joint_threshold="0.05"
+          detect_left_gripper="false"
+          detect_right_gripper="false"
+          left_gripper_joint="gripper_l_joint1"
+          right_gripper_joint="gripper_r_joint1"
+          gripper_closed_value="1.0"
+          gripper_open_value="0.0"
+          gripper_threshold="0.05"
+          timeout_sec="0.0"
+          resume_delay_sec="15"/>
+        <SendCommand name="Stop Inference" target="INFERENCE" command="STOP"/>
+        <JointControl name="Secure Roll"
+          command_only_gripper="gripper_r_joint1"
+          enable_head="false"
+          head_positions="0.0, 0.0"
+          enable_arms="true"
+          left_joint_names=""
+          left_positions=""
+          right_joint_names="arm_r_joint1, arm_r_joint2, arm_r_joint3, arm_r_joint4, arm_r_joint5, arm_r_joint6, arm_r_joint7, gripper_r_joint1"
+          right_positions="0.6825974821592996, -0.1303643985204688, -0.12883041773258314, -2.211988311906189, -0.07822103595726235, -0.0045779739138462104, 0.6027824245065572, 1"
+          enable_lift="false"
+          lift_position="0.0"
+          duration="2.0"/>
+        <SendCommand name="Unload Model" target="INFERENCE" command="CLEAR"/>
+      </Sequence>
+    </Sequence>
+  </BehaviorTree>
+</root>

@@ -1,0 +1,53 @@
+<!-- Single bin approach. A failed path check halts FollowPath before the
+     recovery Wait. Never clear obstacle evidence, spin, or back up here. -->
+<root BTCPP_format="4" main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+    <RecoveryNode number_of_retries="6" name="BinApproach">
+      <Sequence>
+        <Script code="tracking := false; grace := false"/>
+        <PipelineSequence>
+          <ControllerSelector selected_controller="{selected_controller}" default_controller="FollowPath" topic_name="controller_selector"/>
+          <PlannerSelector selected_planner="{selected_planner}" default_planner="GridBased" topic_name="planner_selector"/>
+          <RateController hz="2.0">
+            <Sequence>
+              <!-- Observe the goal even during the initial plan. A changed
+                   destination must never inherit the previous path. -->
+              <Fallback>
+                <Inverter><GlobalUpdatedGoal/></Inverter>
+                <ScriptCondition code="!tracking"/>
+              </Fallback>
+              <Fallback>
+                <ScriptCondition code="!tracking"/>
+                <IsPathValid path="{path}" server_timeout="150"/>
+              </Fallback>
+              <Fallback>
+                <Sequence>
+                  <ScriptCondition code="tracking &amp;&amp; grace"/>
+                  <Inverter><PathExpiringTimer path="{path}" seconds="5.0"/></Inverter>
+                </Sequence>
+                <Sequence>
+                  <!-- On abort Nav2 clears the output. Keep that separate
+                       from the verified path currently used by FollowPath. -->
+                  <ComputePathToPose goal="{goal}" path="{candidate}" planner_id="{selected_planner}" error_code_id="{compute_path_error_code}"/>
+                  <SetBlackboard output_key="path" value="{candidate}"/>
+                  <Script code="tracking = true; grace = true"/>
+                </Sequence>
+                <Sequence>
+                  <ScriptCondition code="tracking &amp;&amp; grace"/>
+                  <WouldAPlannerRecoveryHelp error_code="{compute_path_error_code}"/>
+                  <IsPathValid path="{path}" server_timeout="150"/>
+                  <Script code="grace = false"/>
+                </Sequence>
+              </Fallback>
+            </Sequence>
+          </RateController>
+          <FollowPath path="{path}" controller_id="{selected_controller}" error_code_id="{follow_path_error_code}"/>
+        </PipelineSequence>
+      </Sequence>
+      <ReactiveFallback>
+        <GoalUpdated/>
+        <Wait wait_duration="1.0"/>
+      </ReactiveFallback>
+    </RecoveryNode>
+  </BehaviorTree>
+</root>

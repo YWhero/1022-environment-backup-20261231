@@ -1,0 +1,133 @@
+{
+  "services": {
+    "router": {
+      "network_mode": "host",
+      "ipc": "host",
+      "environment": {
+        "REPLICA_HOST_TRANSPORT": "1",
+        "ROS_DOMAIN_ID": "88",
+        "ZENOH_SHM_ENABLED": "true",
+        "ZENOH_TRANSPORT_SHM_ENABLED": "true",
+        "ZENOH_ROUTER_PORT": "17447",
+        "ZENOH_CONFIG_OVERRIDE": "listen/endpoints=[\"tcp/127.0.0.1:17447\"];transport/shared_memory/enabled=true"
+      },
+      "ulimits": {
+        "memlock": {
+          "soft": 268435456,
+          "hard": 268435456
+        }
+      }
+    },
+    "worker": {
+      "network_mode": "host",
+      "ipc": "host",
+      "environment": {
+        "REPLICA_HOST_TRANSPORT": "1",
+        "ROS_DOMAIN_ID": "88",
+        "ZENOH_SHM_ENABLED": "true",
+        "ZENOH_TRANSPORT_SHM_ENABLED": "true",
+        "ZENOH_ROUTER_PORT": "17447",
+        "ZENOH_CONFIG_OVERRIDE": "connect/endpoints=[\"tcp/127.0.0.1:17447\"];transport/shared_memory/enabled=true"
+      },
+      "ulimits": {
+        "memlock": {
+          "soft": 536870912,
+          "hard": 536870912
+        }
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/home/robotis/robotis-replica-lab/runtime/zenoh_shm/libzenohc.so",
+          "target": "/opt/ros/jazzy/opt/zenoh_cpp_vendor/lib/libzenohc.so",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "cyclo": {
+      "network_mode": "host",
+      "ipc": "host",
+      "environment": {
+        "REPLICA_HOST_TRANSPORT": "1",
+        "ROS_DOMAIN_ID": "88",
+        "ZENOH_SHM_ENABLED": "true",
+        "ZENOH_TRANSPORT_SHM_ENABLED": "true",
+        "ZENOH_ROUTER_PORT": "17447",
+        "ZENOH_CONFIG_OVERRIDE": "connect/endpoints=[\"tcp/127.0.0.1:17447\"];transport/shared_memory/enabled=true"
+      },
+      "ulimits": {
+        "memlock": {
+          "soft": 805306368,
+          "hard": 805306368
+        }
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/home/robotis/robotis-replica-lab/runtime/zenoh_shm/libzenohc.so",
+          "target": "/opt/ros/jazzy/opt/zenoh_cpp_vendor/lib/libzenohc.so",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "groot": {
+      "network_mode": "host",
+      "ipc": "host",
+      "environment": {
+        "REPLICA_HOST_TRANSPORT": "1",
+        "ROS_DOMAIN_ID": "88",
+        "ZENOH_SHM_ENABLED": "true",
+        "ZENOH_TRANSPORT_SHM_ENABLED": "true",
+        "ZENOH_ROUTER_PORT": "17447",
+        "ZENOH_CONFIG_OVERRIDE": "connect/endpoints=[\"tcp/127.0.0.1:17447\"];transport/shared_memory/enabled=true"
+      },
+      "ulimits": {
+        "memlock": {
+          "soft": 536870912,
+          "hard": 536870912
+        }
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "/home/robotis/robotis-replica-lab/runtime/zenoh_shm/zenoh.abi3.so",
+          "target": "/gr00t/.venv/lib/python3.10/site-packages/zenoh/zenoh.abi3.so",
+          "read_only": true,
+          "bind": {
+            "create_host_path": false
+          }
+        }
+      ]
+    },
+    "lerobot": {
+      "network_mode": "host",
+      "ipc": "host",
+      "environment": {
+        "REPLICA_HOST_TRANSPORT": "1",
+        "ROS_DOMAIN_ID": "88",
+        "ZENOH_SHM_ENABLED": "true",
+        "ZENOH_TRANSPORT_SHM_ENABLED": "true",
+        "ZENOH_ROUTER_PORT": "17447",
+        "ZENOH_CONFIG_OVERRIDE": "connect/endpoints=[\"tcp/127.0.0.1:17447\"];transport/shared_memory/enabled=true"
+      },
+      "ulimits": {
+        "memlock": {
+          "soft": 268435456,
+          "hard": 268435456
+        }
+      }
+    },
+    "relay": {
+      "profiles": [
+        "legacy-relay"
+      ],
+      "network_mode": "none"
+    }
+  }
+}

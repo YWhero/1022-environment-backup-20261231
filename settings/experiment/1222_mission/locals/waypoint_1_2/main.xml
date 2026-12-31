@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4" main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+    <Sequence name="Remove Core">
+      <JointControl name="Docking Pose"
+        command_only_gripper="gripper_l_joint1, gripper_r_joint1"
+        enable_head="true"
+        head_positions="0.7286408742454724, -2.0694557179012918e-13"
+        enable_arms="true"
+        left_joint_names="arm_l_joint1, arm_l_joint2, arm_l_joint3, arm_l_joint4, arm_l_joint5, arm_l_joint6, arm_l_joint7, gripper_l_joint1"
+        left_positions="0.8972709028889518, 0, -0.05366535912618673, -2.56172394731921, 0.022985743368473904, 0.4601702679158816, 0.05745365330268741, 0"
+        right_joint_names="arm_r_joint1, arm_r_joint2, arm_r_joint3, arm_r_joint4, arm_r_joint5, arm_r_joint6, arm_r_joint7, gripper_r_joint1"
+        right_positions="0.8972469344391412, 0, 0.053641390676376015, -2.5617359315441153, -0.02299772759337926, 0.46014629946607094, -0.057412282535232735, 0"
+        enable_lift="true"
+        lift_position="-0.12159"
+        duration="2.0"/>
+      <VisionDock target="papercore" name="Vision Docking" timeout="60.0"/>
+      <Sequence name="Core Extraction">
+        <JointControl name="Ready Pose"
+          command_only_gripper="gripper_l_joint1, gripper_r_joint1"
+          enable_head="true"
+          head_positions="0.7286408742454724, -2.0694557179012918e-13"
+          enable_arms="true"
+          left_joint_names="arm_l_joint1, arm_l_joint2, arm_l_joint3, arm_l_joint4, arm_l_joint5, arm_l_joint6, arm_l_joint7, gripper_l_joint1"
+          left_positions="0.539937268885935, 0, -0.05366535912618673, -2.5617359315441153, 0.022985743368473904, 0.4601702679158816, 0.0574226252270964, 0.0015339807878856412"
+          right_joint_names="arm_r_joint1, arm_r_joint2, arm_r_joint3, arm_r_joint4, arm_r_joint5, arm_r_joint6, arm_r_joint7, gripper_r_joint1"
+          right_positions="0.5399133004361243, 0, 0.053641390676376015, -2.5617359315441153, -0.02299772759337926, 0.46014629946607094, -0.057412282535232735, 0"
+          enable_lift="true"
+          lift_position="-0.12159"
+          duration="2.0"/>
+        <SendCommand name="Load Model"
+          target="INFERENCE"
+          command="LOAD"
+          model="groot:n17"
+          policy_path="/workspace/model/groot/GR00T-N1.7-PaperTowelCore-803-820-825-826-35k-20261208/checkpoint-20000"
+          task_instruction="Remove the empty paper towel core from the holder and keep holding it."
+          inference_mode="robot"
+          action_request_mode="sync"
+          initial_pose_sync="true"
+          initial_pose_sync_duration_s="5"
+          inference_hz="15"
+          control_hz="100"
+          chunk_align_window_s="0.3"
+          acceleration_mode="pytorch"/>
+        <SendCommand name="Start Inference"
+          target="INFERENCE"
+          command="RESUME"
+          task_instruction="Remove the empty paper towel core from the holder and keep holding it."
+          initial_pose_sync="true"
+          initial_pose_sync_duration_s="5"/>
+        <ArmStateGate name="Check End Pose"
+          left_target_joints=""
+          left_target_positions=""
+          right_target_joints="arm_r_joint1, arm_r_joint2, arm_r_joint3, arm_r_joint4, arm_r_joint5, arm_r_joint6, arm_r_joint7"
+          right_target_positions="0.5399252846610296, 0, 0.05365337490128137, -2.56172394731921, -0.02299772759337926, 0.4601582836909763, -0.057463995994551084"
+          joint_threshold="0.05"
+          detect_left_gripper="false"
+          detect_right_gripper="false"
+          left_gripper_joint="gripper_l_joint1"
+          right_gripper_joint="gripper_r_joint1"
+          gripper_closed_value="1.0"
+          gripper_open_value="0.0"
+          gripper_threshold="0.05"
+          timeout_sec="0"
+          resume_delay_sec="15"/>
+      </Sequence>
+      <SendCommand name="Stop Inference" target="INFERENCE" command="STOP"/>
+      <JointControl name="Secure Core"
+        command_only_gripper="gripper_l_joint1, gripper_r_joint1"
+        enable_head="false"
+        head_positions="0.0, 0.0"
+        enable_arms="true"
+        left_joint_names="arm_l_joint1, arm_l_joint2, arm_l_joint3, arm_l_joint4, arm_l_joint5, arm_l_joint6, arm_l_joint7, gripper_l_joint1"
+        left_positions="0.21269602362026843, 0.5199955186434216, 0.0684898453341128, -1.791989165873063, 0.17409483520011493, 0, -1.397194243863194, 0"
+        right_joint_names="arm_r_joint1, arm_r_joint2, arm_r_joint3, arm_r_joint4, arm_r_joint5, arm_r_joint6, arm_r_joint7, gripper_r_joint1"
+        right_positions="0.21268403939536307, -0.5199955186434216, -0.0684898453341128, -1.791989165873063, -0.17409483520011493, 0, 1.397194243863194, 1.0921943209745766"
+        enable_lift="false"
+        lift_position="0.0"
+        duration="2.0"/>
+      <SendCommand name="Unload Model" target="INFERENCE" command="CLEAR"/>
+      <BaseMove name="Retreat"
+        direction="backward"
+        distance_m="0.5"
+        speed_mps="0.05"
+        timeout_sec="20.0"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

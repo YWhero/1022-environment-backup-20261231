@@ -1,0 +1,9 @@
+# follower
+SUBSYSTEM=="tty", ENV{ID_SERIAL}=="FTDI_USB__-__Serial_Converter_FOLLOWER", SYMLINK+="follower", MODE="0666", ATTR{device/latency_timer}="1"
+# leader
+SUBSYSTEM=="tty", ENV{ID_SERIAL}=="FTDI_USB__-__Serial_Converter_LEADER_LEFT", SYMLINK+="left_leader", MODE="0666", ATTR{device/latency_timer}="1"
+SUBSYSTEM=="tty", ENV{ID_SERIAL}=="FTDI_USB__-__Serial_Converter_LEADER_RIGHT", SYMLINK+="right_leader", MODE="0666", ATTR{device/latency_timer}="1"
+
+# USB monitor
+ACTION=="add", SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", RUN+="/usr/bin/logger -p local0.notice -t usb-monitor action=add port=%k devpath=%p vendor=%E{ID_VENDOR_ID} model=%E{ID_MODEL_ID} serial=%E{ID_SERIAL_SHORT} product=%E{ID_MODEL}"
+ACTION=="remove", SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_device", RUN+="/usr/bin/logger -p local0.notice -t usb-monitor action=remove port=%k devpath=%p vendor=%E{ID_VENDOR_ID} model=%E{ID_MODEL_ID} serial=%E{ID_SERIAL_SHORT} product=%E{ID_MODEL}"

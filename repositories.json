@@ -1,0 +1,1428 @@
+{
+  "/home/robotis/Desktop/install-docker": {
+    "refs": {
+      "refs/heads/main": "07c8d29e870ed0987e388a26f4ecd330a7ae3931"
+    },
+    "head": "07c8d29e870ed0987e388a26f4ecd330a7ae3931",
+    "symbolic": "refs/heads/main",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/jetsonhacks/install-docker.git"
+    },
+    "common_dir": "/home/robotis/Desktop/install-docker/.git",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "07c8d29e870ed0987e388a26f4ecd330a7ae3931",
+      "refs/remotes/origin/main": "07c8d29e870ed0987e388a26f4ecd330a7ae3931"
+    }
+  },
+  "/home/robotis/ai_worker": {
+    "refs": {
+      "refs/heads/feature-intelligence": "463b9079950e133e724069aee92b498baee03bc4",
+      "refs/heads/main": "4cece888d9d627d22efa49a40b745f5503c94c8e",
+      "refs/stash": "9b2e0901792f556da7e8428ad0e97f6816831776",
+      "refs/tags/1.0.1": "f62e99658a6fe7764ae1c0eba004b025dd6ad06b",
+      "refs/tags/1.0.2": "9fccc8da9efa3799049fde16b332a27646badc56",
+      "refs/tags/1.0.3": "794a4cde15c9240b45874514069fd86bdd485394",
+      "refs/tags/1.0.5": "cd868d2c73f42b3034d73d71c352b3fe3e2b40d3",
+      "refs/tags/1.0.6": "a7dc2052b27682708f76083f38c1bc6932809d57",
+      "refs/tags/1.0.7": "69663116e20e5b23924954d009319716451f44ab",
+      "refs/tags/1.0.8": "bea0b3e7e737d7f4c0097b4a97b2c17b21035241",
+      "refs/tags/1.0.9": "f0f1dcece07b1aac9ea67faef769e7bc6091765e",
+      "refs/tags/1.1.10": "3a68f473e29af1248e7ecb911d10704fc24efedf",
+      "refs/tags/1.1.11": "3ab0abf8a5e855ddd2d3e246da2687cc2bc6f16f",
+      "refs/tags/1.1.12": "25aa72d46e72b7dfa01aa516aee14a773a1a4667",
+      "refs/tags/1.1.14": "ac74fd5194129d05c63470b1a5d355c8d7ccc3fc",
+      "refs/tags/1.1.16": "b4b2a2e79f2abc84f7c108714a865166312c268d",
+      "refs/tags/1.1.17": "112660e4b39e20149b4ff8f568ac0446cc39f5a9",
+      "refs/tags/1.1.18": "b79d9dcc403eff3d1a7bae576793a34c9fa3e7db",
+      "refs/tags/1.1.19": "1495fc990b0c42d6ef7ae0f7e16d6a4a35253005",
+      "refs/tags/1.1.20": "e6861a90742bc91b727bb650c3c9e4058721a20e",
+      "refs/tags/1.1.21": "7b5ba9990c8ca0e51bbe06737d3b2de051e6789d",
+      "refs/tags/1.1.4": "e2a84ffd8b1f1cb862502922fdc057d12f4da4d4",
+      "refs/tags/1.1.5": "6f7e34bc76f6ead071f83302d9e2653192c98bee",
+      "refs/tags/1.1.6": "088575b13367191bac78521114f671b63c60e2c6",
+      "refs/tags/1.1.7": "a1be629ae692a2df634e268e244647c98fb5f058",
+      "refs/tags/1.1.8": "d8c86d89418f75f83fd557c062b0b5b581f1c7b3",
+      "refs/tags/1.1.9": "ea6e49814d2b1848431ed62208bf26c6ac768f39",
+      "refs/tags/1.2.0": "4a8e54842a7051157ca7d41b2302d462bcbab407",
+      "refs/tags/1.2.1": "873a6ec6cac63b6183364772347f52a631151499",
+      "refs/tags/1.2.2": "1472b7317aa420bc594713ca633882588b0121a4",
+      "refs/tags/1.3.0": "2dd20316f60a96eb5799891ae0a4f65b9b30b7f1",
+      "refs/tags/1.3.1": "4cece888d9d627d22efa49a40b745f5503c94c8e",
+      "refs/tags/1.3.2": "e23efb3e421bd1d6c744045fcbe7e153193f13e0",
+      "refs/tags/2.0.0": "e8c2eacb612e47473cdf03e44bee6d527c00b4f9",
+      "refs/tags/2.0.1": "49c09907ed379541cd4795f80e4de3bde5addd07",
+      "refs/tags/2.0.2": "6961f7e7368329d57ebf2adf0fdba08680a43949",
+      "refs/tags/2.2.0": "01baa2faff866dff5532471806f646dcff7e1b0e",
+      "refs/tags/2.2.1": "a960381bf6aa7488521006792ac387e82d1c7e59",
+      "refs/tags/2.2.2": "a9bd466ba9f1ad762bc20cab307e10d91bee1478",
+      "refs/tags/2.2.4": "e02c883f57fed84e06d0be6728334036cb362acf",
+      "refs/tags/2.2.5": "2e29aae2dee9926691922fc0fa58d97ad88e068f",
+      "refs/tags/2.2.6": "be8ed62384076bd3979ce55b6d5313f435f81475",
+      "refs/tags/2.2.7": "897ef342ff0e1b2ef59d6afbb5195b410d57b85f"
+    },
+    "head": "463b9079950e133e724069aee92b498baee03bc4",
+    "symbolic": "refs/heads/feature-intelligence",
+    "shallow": [],
+    "stash": [
+      "9b2e0901792f556da7e8428ad0e97f6816831776",
+      "ea65e8b70f33761aae92b12900d55708fccedecd",
+      "60f27de61fd0f8ddb4afb4b6fac62ec2a306d0d1",
+      "a093a6ac64789f3e536736e91c3203737799199e",
+      "09bec532b6c51c0e6dc773217d75d48237bfef7e",
+      "7acd77def5b8f51ee053ccdde8f09e8b42fcdad2",
+      "6f21418587197235fac7bc373c1f02398b2046b1",
+      "0e5054657f4140ce3f55d921861f02201945180a",
+      "a456b4ac45de5e2391d99d1df58b3ada2c0147e5",
+      "5b333c643719a18953afbef7d89b99c2dffd2ba8",
+      "9b31cdb2546bbc2dc445b6a70917e5e201b9cbd5",
+      "11a097cdfefe151c57446e02f720171b662b13cd",
+      "cc491bb725e0c8aa5bfac5faa4e25997b1fc1e8c",
+      "d1c9208b360a768f890176a363600b8973b8d0c9",
+      "206adadf88c688cf5e7adcf25bec13110526c982"
+    ],
+    "remotes": {
+      "hj": "https://github.com/ROBOTIS-GIT/ai_worker.git",
+      "origin": "https://github.com/ROBOTIS-GIT/ai_worker.git"
+    },
+    "common_dir": "/home/robotis/ai_worker/.git",
+    "branch_config": {
+      "branch.feature-intelligence.remote": "origin",
+      "branch.feature-intelligence.merge": "refs/heads/feature-intelligence",
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "897ef342ff0e1b2ef59d6afbb5195b410d57b85f",
+      "refs/remotes/origin/feature-1.2.0": "eedfd7fb0b1d5f7fb69f91e88651a4264149eece",
+      "refs/remotes/origin/feature-1.2.2-unified-s6-service": "5ef3612f53b0ce07cbca307b717ea8f2cae556ac",
+      "refs/remotes/origin/feature-1022-system-mini-leader": "a0dce109a8ba7a5843316a2e3ceed195b645bed4",
+      "refs/remotes/origin/feature-add-s6-agent": "e566ad1e6e57aea46270d154b2c9681b0eb8d5ea",
+      "refs/remotes/origin/feature-ces-test": "de856414492a0ac62aed283a077973815ae58135",
+      "refs/remotes/origin/feature-ces-test-merge": "e053a833c95e2fd6582848cb806bf86f7f20a9ee",
+      "refs/remotes/origin/feature-eef-pose": "5d485e2e7e9c759cf397201a64476dc3e1e7932d",
+      "refs/remotes/origin/feature-f2": "79a8b2d0dacb65d901667d676fb02acc1849c18c",
+      "refs/remotes/origin/feature-ffw-mobile-base": "5d4f692015a6746585e60c2011bbf7546637c761",
+      "refs/remotes/origin/feature-ffw-wheel-radius": "9b92eaf03ab9bc0ac993520d514645b0d1e3446f",
+      "refs/remotes/origin/feature-intelligence": "463b9079950e133e724069aee92b498baee03bc4",
+      "refs/remotes/origin/feature-nav2-merge": "c62c318630593f3b3f7714f3ec897b81f5ad5013",
+      "refs/remotes/origin/feature-novnc": "1a69b2478e915f94f8dceb9069030c8cdabfb22c",
+      "refs/remotes/origin/feature-robotis-hand": "9143fba615b04a0a77129c19cb7f6b206f9552db",
+      "refs/remotes/origin/feature-set-f2": "bf458180f6feaf283ce5bdff23118ca44020e127",
+      "refs/remotes/origin/feature-sh5-lidar": "c124f235fbb3da3f91f66e507fa9c7ffc67b9537",
+      "refs/remotes/origin/feature-sh5-release": "b43f64daeb92bf69c89a0e9835489d89ffd5be1f",
+      "refs/remotes/origin/feature-swerve-3turn": "f97ffef0d53584834d7de86b8f04a710cee58963",
+      "refs/remotes/origin/feature-system": "288a4a232ea4b8c886604292cc75e89edeec4b73",
+      "refs/remotes/origin/feature-system-manager-dev": "9c7773cffb38721b2d14116f311f155e49b7bc06",
+      "refs/remotes/origin/feature-zenoh-update": "eaf279212d42aff01cc71b21687ddefd9b4033ba",
+      "refs/remotes/origin/feature-zenoh-updates": "c319f03ee1d58663ee33ca999aa8ec15e3fea656",
+      "refs/remotes/origin/feature_gazebo_test": "79042704b733d3a5fce64bae6f3debc7b23b7001",
+      "refs/remotes/origin/main": "897ef342ff0e1b2ef59d6afbb5195b410d57b85f"
+    }
+  },
+  "/home/robotis/ai_worker/ffw_april_head_calibration": {
+    "refs": {
+      "refs/heads/main": "2cde4530b412dbf39ae3c1ae50825e34ccc47dd3"
+    },
+    "head": "2cde4530b412dbf39ae3c1ae50825e34ccc47dd3",
+    "symbolic": "refs/heads/main",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/ROBOTIS-GIT/ffw_april_head_calibration.git"
+    },
+    "common_dir": "/home/robotis/ai_worker/ffw_april_head_calibration/.git",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "2cde4530b412dbf39ae3c1ae50825e34ccc47dd3",
+      "refs/remotes/origin/main": "2cde4530b412dbf39ae3c1ae50825e34ccc47dd3"
+    }
+  },
+  "/home/robotis/ai_worker/v_marker_estimation": {
+    "refs": {
+      "refs/heads/feature-pose-debug": "0277821927b2a17054457dac7c7c953fe24005da",
+      "refs/heads/sungho_woo": "0277821927b2a17054457dac7c7c953fe24005da"
+    },
+    "head": "0277821927b2a17054457dac7c7c953fe24005da",
+    "symbolic": "refs/heads/sungho_woo",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/sunghowoo/v_marker_estimation.git"
+    },
+    "common_dir": "/home/robotis/ai_worker/v_marker_estimation/.git",
+    "branch_config": {
+      "branch.sungho_woo.remote": "origin",
+      "branch.sungho_woo.merge": "refs/heads/sungho_woo"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "0277821927b2a17054457dac7c7c953fe24005da",
+      "refs/remotes/origin/feature-pose-debug": "0277821927b2a17054457dac7c7c953fe24005da",
+      "refs/remotes/origin/sungho_woo": "0277821927b2a17054457dac7c7c953fe24005da"
+    }
+  },
+  "/home/robotis/ai_worker/docker/workspace/docker-novnc": {
+    "refs": {
+      "refs/heads/main": "6c960f69cd58104b4b02f377517d1e4b9cf99a0d"
+    },
+    "head": "6c960f69cd58104b4b02f377517d1e4b9cf99a0d",
+    "symbolic": "refs/heads/main",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/Woojin-Crive/docker-novnc"
+    },
+    "common_dir": "/home/robotis/ai_worker/docker/workspace/docker-novnc/.git",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "6c960f69cd58104b4b02f377517d1e4b9cf99a0d",
+      "refs/remotes/origin/main": "6c960f69cd58104b4b02f377517d1e4b9cf99a0d",
+      "refs/remotes/origin/master": "aebb0a33b422dc60c3897a72ab74b962e634bae8"
+    }
+  },
+  "/home/robotis/ai_worker/docker/workspace/right-arm-1022-review/source": {
+    "refs": {},
+    "head": null,
+    "common_dir": "/home/robotis/ai_worker/docker/workspace/right-arm-1022-review/source/.git",
+    "branch_config": {},
+    "remote_refs": {}
+  },
+  "/home/robotis/cyclo-docking-validation/cyclo_intelligence": {
+    "refs": {
+      "refs/heads/feature/docking-teach": "46fb173edaccf28476068b71edaf604da1e031bd"
+    },
+    "head": "46fb173edaccf28476068b71edaf604da1e031bd",
+    "symbolic": "refs/heads/feature/docking-teach",
+    "shallow": [
+      "350677812ab7d1eb7f2526991aa6463a063bee35"
+    ],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/YWhero/cyclo_intelligence.git"
+    },
+    "common_dir": "/home/robotis/cyclo-docking-validation/cyclo_intelligence/.git",
+    "branch_config": {
+      "branch.feature/docking-teach.remote": "origin",
+      "branch.feature/docking-teach.merge": "refs/heads/feature/docking-teach"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/feature/docking-teach": "46fb173edaccf28476068b71edaf604da1e031bd"
+    }
+  },
+  "/home/robotis/cyclo-docking-validation/ai_worker": {
+    "refs": {
+      "refs/heads/main": "255571ba47e4527906af918660a6d3ab454ea5c6"
+    },
+    "head": "255571ba47e4527906af918660a6d3ab454ea5c6",
+    "symbolic": "refs/heads/main",
+    "shallow": [
+      "255571ba47e4527906af918660a6d3ab454ea5c6"
+    ],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/ROBOTIS-GIT/ai_worker.git"
+    },
+    "common_dir": "/home/robotis/cyclo-docking-validation/ai_worker/.git",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "255571ba47e4527906af918660a6d3ab454ea5c6",
+      "refs/remotes/origin/main": "255571ba47e4527906af918660a6d3ab454ea5c6"
+    }
+  },
+  "/home/robotis/cyclo-docking-ywhero": {
+    "refs": {
+      "refs/heads/feature/docking-teach": "350677812ab7d1eb7f2526991aa6463a063bee35",
+      "refs/heads/main": "350677812ab7d1eb7f2526991aa6463a063bee35"
+    },
+    "head": "350677812ab7d1eb7f2526991aa6463a063bee35",
+    "symbolic": "refs/heads/feature/docking-teach",
+    "shallow": [
+      "350677812ab7d1eb7f2526991aa6463a063bee35"
+    ],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/YWhero/cyclo_intelligence.git",
+      "upstream": "https://github.com/ROBOTIS-GIT/cyclo_intelligence.git"
+    },
+    "common_dir": "/home/robotis/cyclo-docking-ywhero/.git",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "350677812ab7d1eb7f2526991aa6463a063bee35",
+      "refs/remotes/origin/main": "350677812ab7d1eb7f2526991aa6463a063bee35",
+      "refs/remotes/upstream/main": "350677812ab7d1eb7f2526991aa6463a063bee35"
+    }
+  },
+  "/home/robotis/cyclo_intelligence": {
+    "refs": {
+      "refs/heads/feature-demo-prep": "180719063af5efd473828ae581f8c8bf559092de",
+      "refs/heads/main": "9d6fa54849fe527a1583a86ec5d53e75bb401489",
+      "refs/stash": "af36800d266c978d68a84fbd19907aa584dc5722",
+      "refs/tags/1.0.0": "0d1ef97facf83a29f1a0af0a9c7706c252d2575a",
+      "refs/tags/1.2.0": "8065dfc1764c0279e314493136979b99c246de9b",
+      "refs/tags/1.2.1": "df9dec129ebe529a3dcb01585ea8c53b2a839e88",
+      "refs/tags/1.2.2": "7af25720c2a687a19e3c3a5b69505c6685c4ee34",
+      "refs/tags/1.3.0": "9c2ac91d9b432d0a7d143eba9b4ebcf611887d85",
+      "refs/tags/1.3.1": "4be3ff7667aa1f168ce3a180b2b4e95dee1b5511",
+      "refs/tags/1.4.0": "e648425e1f724ba61a8060369e200bd3e0f2a877"
+    },
+    "head": "9d6fa54849fe527a1583a86ec5d53e75bb401489",
+    "symbolic": "refs/heads/main",
+    "shallow": [],
+    "stash": [
+      "af36800d266c978d68a84fbd19907aa584dc5722",
+      "cb0f0ec4bee3db3930f8d049bc23fc9617877e09"
+    ],
+    "remotes": {
+      "origin": "https://github.com/ROBOTIS-GIT/cyclo_intelligence.git"
+    },
+    "common_dir": "/home/robotis/cyclo_intelligence/.git",
+    "branch_config": {
+      "branch.feature-demo-prep.remote": "origin",
+      "branch.feature-demo-prep.merge": "refs/heads/feature-demo-prep",
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/feature-demo-prep": "180719063af5efd473828ae581f8c8bf559092de",
+      "refs/remotes/origin/main": "9d6fa54849fe527a1583a86ec5d53e75bb401489"
+    }
+  },
+  "/home/robotis/cyclo_intelligence/cyclo_brain/policy/lerobot/lerobot": {
+    "refs": {
+      "refs/heads/main": "240b4a0314ae0879cdd928c7f4bdc1eee9a01b3b"
+    },
+    "head": "c8ce413d738da15a2eed2d0832315779ea28cbf9",
+    "symbolic": "",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/ROBOTIS-GIT/lerobot-cyclo.git"
+    },
+    "common_dir": "/home/robotis/cyclo_intelligence/.git/modules/cyclo_brain/policy/lerobot/lerobot",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "240b4a0314ae0879cdd928c7f4bdc1eee9a01b3b",
+      "refs/remotes/origin/main": "240b4a0314ae0879cdd928c7f4bdc1eee9a01b3b"
+    }
+  },
+  "/home/robotis/cyclo_intelligence/cyclo_brain/policy/groot/Isaac-GR00T": {
+    "refs": {
+      "refs/heads/main": "e81d02b5c561dfafd0556f2a4a602016e670920c"
+    },
+    "head": "e81d02b5c561dfafd0556f2a4a602016e670920c",
+    "symbolic": "",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/ROBOTIS-GIT/Isaac-GR00T-n1.7.git"
+    },
+    "common_dir": "/home/robotis/cyclo_intelligence/.git/modules/cyclo_brain/policy/groot/Isaac-GR00T",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "e81d02b5c561dfafd0556f2a4a602016e670920c",
+      "refs/remotes/origin/main": "e81d02b5c561dfafd0556f2a4a602016e670920c"
+    }
+  },
+  "/home/robotis/cyclo_intelligence/cyclo_brain/policy/groot/Isaac-GR00T/external_dependencies/robocasa-gr1-tabletop-tasks": {
+    "refs": {
+      "refs/heads/main": "4840e671596f93ca03651524b9f72ffb1aadfeff"
+    },
+    "head": "4840e671596f93ca03651524b9f72ffb1aadfeff",
+    "symbolic": "",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/robocasa/robocasa-gr1-tabletop-tasks"
+    },
+    "common_dir": "/home/robotis/cyclo_intelligence/.git/modules/cyclo_brain/policy/groot/Isaac-GR00T/modules/external_dependencies/robocasa-gr1-tabletop-tasks",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "4840e671596f93ca03651524b9f72ffb1aadfeff",
+      "refs/remotes/origin/main": "4840e671596f93ca03651524b9f72ffb1aadfeff"
+    }
+  },
+  "/home/robotis/cyclo_intelligence/cyclo_brain/policy/groot/Isaac-GR00T/external_dependencies/robocasa": {
+    "refs": {
+      "refs/heads/main": "d89d481ce9c76da7f179466981676e268aa842e5"
+    },
+    "head": "d89d481ce9c76da7f179466981676e268aa842e5",
+    "symbolic": "",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/squarefk/robocasa"
+    },
+    "common_dir": "/home/robotis/cyclo_intelligence/.git/modules/cyclo_brain/policy/groot/Isaac-GR00T/modules/external_dependencies/robocasa",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "d89d481ce9c76da7f179466981676e268aa842e5",
+      "refs/remotes/origin/main": "d89d481ce9c76da7f179466981676e268aa842e5"
+    }
+  },
+  "/home/robotis/cyclo_intelligence/cyclo_brain/policy/groot/Isaac-GR00T/external_dependencies/LIBERO": {
+    "refs": {
+      "refs/heads/master": "8f1084e3132a39270c3a13ebe37270a43ece2a01"
+    },
+    "head": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+    "symbolic": "",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/Lifelong-Robot-Learning/LIBERO.git"
+    },
+    "common_dir": "/home/robotis/cyclo_intelligence/.git/modules/cyclo_brain/policy/groot/Isaac-GR00T/modules/external_dependencies/LIBERO",
+    "branch_config": {
+      "branch.master.remote": "origin",
+      "branch.master.merge": "refs/heads/master"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+      "refs/remotes/origin/master": "8f1084e3132a39270c3a13ebe37270a43ece2a01"
+    }
+  },
+  "/home/robotis/cyclo_intelligence/cyclo_brain/policy/groot/Isaac-GR00T/external_dependencies/SimplerEnv": {
+    "refs": {
+      "refs/heads/main": "8a2d286c926c1371927caa7651a412b4cc331756"
+    },
+    "head": "8a2d286c926c1371927caa7651a412b4cc331756",
+    "symbolic": "",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/squarefk/SimplerEnv.git"
+    },
+    "common_dir": "/home/robotis/cyclo_intelligence/.git/modules/cyclo_brain/policy/groot/Isaac-GR00T/modules/external_dependencies/SimplerEnv",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "8a2d286c926c1371927caa7651a412b4cc331756",
+      "refs/remotes/origin/main": "8a2d286c926c1371927caa7651a412b4cc331756"
+    }
+  },
+  "/home/robotis/cyclo_intelligence/cyclo_brain/policy/groot/Isaac-GR00T/external_dependencies/SimplerEnv/ManiSkill2_real2sim": {
+    "refs": {
+      "refs/heads/main": "c2a9e87c186300b694da6f2497dd68d2c347a4b7"
+    },
+    "head": "c2a9e87c186300b694da6f2497dd68d2c347a4b7",
+    "symbolic": "",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/youliangtan/ManiSkill2_real2sim"
+    },
+    "common_dir": "/home/robotis/cyclo_intelligence/.git/modules/cyclo_brain/policy/groot/Isaac-GR00T/modules/external_dependencies/SimplerEnv/modules/ManiSkill2_real2sim",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "c2a9e87c186300b694da6f2497dd68d2c347a4b7",
+      "refs/remotes/origin/main": "c2a9e87c186300b694da6f2497dd68d2c347a4b7"
+    }
+  },
+  "/home/robotis/cyclo_intelligence/cyclo_brain/sdk/zenoh_ros2_sdk": {
+    "refs": {
+      "refs/heads/main": "be2c4d4595305a9c282fca09820a8b3bfb8076a3",
+      "refs/tags/v0.1.2": "f8ff7c65953589f8294c2baf0bf3a67f8923e783",
+      "refs/tags/v0.1.3": "07bdaf1bc4cc15be549da062b0e935c256b561b0",
+      "refs/tags/v0.1.4": "d48294f11737eb3ce3436dea78bc52b4b437b53b",
+      "refs/tags/v0.1.5": "0cde50bd3f77d77df5e41213b08a6813b82f49b0",
+      "refs/tags/v0.1.6": "202da9e7e0018b99a534bda603785d612d7ece3e",
+      "refs/tags/v0.1.7": "e18195b2d473cf128cbe5f167c28bbd4a9cdd5da",
+      "refs/tags/v0.1.8": "be2c4d4595305a9c282fca09820a8b3bfb8076a3"
+    },
+    "head": "be2c4d4595305a9c282fca09820a8b3bfb8076a3",
+    "symbolic": "",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/ROBOTIS-GIT/zenoh_ros2_sdk.git"
+    },
+    "common_dir": "/home/robotis/cyclo_intelligence/.git/modules/cyclo_brain/sdk/zenoh_ros2_sdk",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "be2c4d4595305a9c282fca09820a8b3bfb8076a3",
+      "refs/remotes/origin/main": "be2c4d4595305a9c282fca09820a8b3bfb8076a3"
+    }
+  },
+  "/home/robotis/cyclo_intelligence_feature_demo": {
+    "refs": {
+      "refs/heads/feature-demo-prep": "180719063af5efd473828ae581f8c8bf559092de",
+      "refs/heads/main": "9d6fa54849fe527a1583a86ec5d53e75bb401489",
+      "refs/stash": "af36800d266c978d68a84fbd19907aa584dc5722",
+      "refs/tags/1.0.0": "0d1ef97facf83a29f1a0af0a9c7706c252d2575a",
+      "refs/tags/1.2.0": "8065dfc1764c0279e314493136979b99c246de9b",
+      "refs/tags/1.2.1": "df9dec129ebe529a3dcb01585ea8c53b2a839e88",
+      "refs/tags/1.2.2": "7af25720c2a687a19e3c3a5b69505c6685c4ee34",
+      "refs/tags/1.3.0": "9c2ac91d9b432d0a7d143eba9b4ebcf611887d85",
+      "refs/tags/1.3.1": "4be3ff7667aa1f168ce3a180b2b4e95dee1b5511",
+      "refs/tags/1.4.0": "e648425e1f724ba61a8060369e200bd3e0f2a877"
+    },
+    "head": "180719063af5efd473828ae581f8c8bf559092de",
+    "symbolic": "refs/heads/feature-demo-prep",
+    "shallow": [],
+    "stash": [
+      "af36800d266c978d68a84fbd19907aa584dc5722",
+      "cb0f0ec4bee3db3930f8d049bc23fc9617877e09"
+    ],
+    "remotes": {
+      "origin": "https://github.com/ROBOTIS-GIT/cyclo_intelligence.git"
+    },
+    "common_dir": "/home/robotis/cyclo_intelligence/.git",
+    "branch_config": {
+      "branch.feature-demo-prep.remote": "origin",
+      "branch.feature-demo-prep.merge": "refs/heads/feature-demo-prep",
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/feature-demo-prep": "180719063af5efd473828ae581f8c8bf559092de",
+      "refs/remotes/origin/main": "9d6fa54849fe527a1583a86ec5d53e75bb401489"
+    }
+  },
+  "/home/robotis/cyclo_intelligence_feature_demo/cyclo_brain/sdk/zenoh_ros2_sdk": {
+    "refs": {
+      "refs/heads/main": "be2c4d4595305a9c282fca09820a8b3bfb8076a3",
+      "refs/tags/v0.1.2": "f8ff7c65953589f8294c2baf0bf3a67f8923e783",
+      "refs/tags/v0.1.3": "07bdaf1bc4cc15be549da062b0e935c256b561b0",
+      "refs/tags/v0.1.4": "d48294f11737eb3ce3436dea78bc52b4b437b53b",
+      "refs/tags/v0.1.5": "0cde50bd3f77d77df5e41213b08a6813b82f49b0",
+      "refs/tags/v0.1.6": "202da9e7e0018b99a534bda603785d612d7ece3e",
+      "refs/tags/v0.1.7": "e18195b2d473cf128cbe5f167c28bbd4a9cdd5da",
+      "refs/tags/v0.1.8": "be2c4d4595305a9c282fca09820a8b3bfb8076a3"
+    },
+    "head": "be2c4d4595305a9c282fca09820a8b3bfb8076a3",
+    "symbolic": "",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/ROBOTIS-GIT/zenoh_ros2_sdk.git"
+    },
+    "common_dir": "/home/robotis/cyclo_intelligence/.git/worktrees/cyclo_intelligence_feature_demo/modules/cyclo_brain/sdk/zenoh_ros2_sdk",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "be2c4d4595305a9c282fca09820a8b3bfb8076a3",
+      "refs/remotes/origin/main": "be2c4d4595305a9c282fca09820a8b3bfb8076a3"
+    }
+  },
+  "/home/robotis/head-safety-review/dynamixel_hardware_interface": {
+    "refs": {
+      "refs/heads/jazzy": "3375b3d0c99c5bcdab11b2dc15c89a2923e2bca2",
+      "refs/tags/1.3.0": "ab7956c735704c62629b4fb6cc78d930dfc8e4d1",
+      "refs/tags/1.4.0": "70ba8b943ef3fb471a6ba26da4eabbdfc78b1f0a",
+      "refs/tags/1.4.1": "ff75941124a21f1e83f75b03dc9f9b751a69a6ad",
+      "refs/tags/1.4.10": "cc338de8293d2f413be9391cab47f11e6453eb78",
+      "refs/tags/1.4.11": "7cc59f399b9e6af11995e6a479fe12bda10f8222",
+      "refs/tags/1.4.12": "30fe4d3b39ea6802c9d4f3de2caed1f5e62cec6d",
+      "refs/tags/1.4.13": "e4832548c953817f79359d8cee9569715466c3f6",
+      "refs/tags/1.4.14": "6c89f47d5922314286ff50d81d61a852da26bc92",
+      "refs/tags/1.4.15": "49a8b09fef160e09ac927c1b0b2a7866a47c92aa",
+      "refs/tags/1.4.16": "34120da8c58d362a108c34c5475f601b34955847",
+      "refs/tags/1.4.2": "b981138c22726f8abdeaf75ecf9a5e095a828f2b",
+      "refs/tags/1.4.3": "541632cc2f573767125fb7b4f07cccea18b54a6a",
+      "refs/tags/1.4.5": "3a0ae6368ce8f2b02bac71f725ffbbdef844903d",
+      "refs/tags/1.4.6": "69527f7bfc203dca148d9567e89eb5a53750fc42",
+      "refs/tags/1.4.7": "4be96ec0e383252968402835b50658ad2f530d37",
+      "refs/tags/1.4.8": "f519f98bc67e7c4c727f1458b6e4fe87e85bfc45",
+      "refs/tags/1.4.9": "02841dd2ae422676e5dc0fea37057bdec3be8cc1",
+      "refs/tags/1.5.0": "68d0d28b413b2f25f879d283073f28ae6982fd01",
+      "refs/tags/1.5.1": "db2b9038e81e8a5a5268a923fd5070515d3c06b9",
+      "refs/tags/1.5.2": "6bb5f93ecad1fe3c231e3ece580344e8f0a6efc3"
+    },
+    "head": "3375b3d0c99c5bcdab11b2dc15c89a2923e2bca2",
+    "symbolic": "refs/heads/jazzy",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/ROBOTIS-GIT/dynamixel_hardware_interface.git"
+    },
+    "common_dir": "/home/robotis/head-safety-review/dynamixel_hardware_interface/.git",
+    "branch_config": {
+      "branch.jazzy.remote": "origin",
+      "branch.jazzy.merge": "refs/heads/jazzy"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "6bb5f93ecad1fe3c231e3ece580344e8f0a6efc3",
+      "refs/remotes/origin/jazzy": "3375b3d0c99c5bcdab11b2dc15c89a2923e2bca2",
+      "refs/remotes/origin/main": "6bb5f93ecad1fe3c231e3ece580344e8f0a6efc3"
+    }
+  },
+  "/home/robotis/hero_dagger/vendor/topic_tools": {
+    "refs": {
+      "refs/heads/jazzy": "462af78b06ad8baafc27ce09cb3dfee96421cfab",
+      "refs/tags/1.3.4": "462af78b06ad8baafc27ce09cb3dfee96421cfab"
+    },
+    "head": "462af78b06ad8baafc27ce09cb3dfee96421cfab",
+    "symbolic": "refs/heads/jazzy",
+    "shallow": [
+      "462af78b06ad8baafc27ce09cb3dfee96421cfab"
+    ],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/ros-tooling/topic_tools.git"
+    },
+    "common_dir": "/home/robotis/hero_dagger/vendor/topic_tools/.git",
+    "branch_config": {
+      "branch.jazzy.remote": "origin",
+      "branch.jazzy.merge": "refs/heads/jazzy"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/jazzy": "462af78b06ad8baafc27ce09cb3dfee96421cfab"
+    }
+  },
+  "/home/robotis/robotis-replica-lab/cyclo_intelligence": {
+    "refs": {
+      "refs/heads/experiment/1022-production-copy": "180719063af5efd473828ae581f8c8bf559092de",
+      "refs/heads/feature-demo-prep": "180719063af5efd473828ae581f8c8bf559092de",
+      "refs/tags/1.0.0": "0d1ef97facf83a29f1a0af0a9c7706c252d2575a",
+      "refs/tags/1.2.0": "8065dfc1764c0279e314493136979b99c246de9b",
+      "refs/tags/1.2.1": "df9dec129ebe529a3dcb01585ea8c53b2a839e88",
+      "refs/tags/1.2.2": "7af25720c2a687a19e3c3a5b69505c6685c4ee34",
+      "refs/tags/1.3.0": "9c2ac91d9b432d0a7d143eba9b4ebcf611887d85",
+      "refs/tags/1.3.1": "4be3ff7667aa1f168ce3a180b2b4e95dee1b5511",
+      "refs/tags/1.4.0": "e648425e1f724ba61a8060369e200bd3e0f2a877"
+    },
+    "head": "180719063af5efd473828ae581f8c8bf559092de",
+    "symbolic": "refs/heads/experiment/1022-production-copy",
+    "shallow": [],
+    "stash": [],
+    "remotes": {},
+    "common_dir": "/home/robotis/robotis-replica-lab/cyclo_intelligence/.git",
+    "branch_config": {
+      "branch.experiment/1022-production-copy.remote": "origin",
+      "branch.experiment/1022-production-copy.merge": "refs/heads/feature-demo-prep",
+      "branch.feature-demo-prep.remote": "origin",
+      "branch.feature-demo-prep.merge": "refs/heads/feature-demo-prep"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "180719063af5efd473828ae581f8c8bf559092de",
+      "refs/remotes/origin/feature-demo-prep": "180719063af5efd473828ae581f8c8bf559092de",
+      "refs/remotes/origin/main": "9d6fa54849fe527a1583a86ec5d53e75bb401489"
+    }
+  },
+  "/home/robotis/robotis-replica-lab/cyclo_intelligence/cyclo_brain/sdk/zenoh_ros2_sdk": {
+    "refs": {
+      "refs/heads/main": "be2c4d4595305a9c282fca09820a8b3bfb8076a3",
+      "refs/tags/v0.1.2": "f8ff7c65953589f8294c2baf0bf3a67f8923e783",
+      "refs/tags/v0.1.3": "07bdaf1bc4cc15be549da062b0e935c256b561b0",
+      "refs/tags/v0.1.4": "d48294f11737eb3ce3436dea78bc52b4b437b53b",
+      "refs/tags/v0.1.5": "0cde50bd3f77d77df5e41213b08a6813b82f49b0",
+      "refs/tags/v0.1.6": "202da9e7e0018b99a534bda603785d612d7ece3e",
+      "refs/tags/v0.1.7": "e18195b2d473cf128cbe5f167c28bbd4a9cdd5da",
+      "refs/tags/v0.1.8": "be2c4d4595305a9c282fca09820a8b3bfb8076a3"
+    },
+    "head": "be2c4d4595305a9c282fca09820a8b3bfb8076a3",
+    "symbolic": "refs/heads/main",
+    "shallow": [],
+    "stash": [],
+    "remotes": {},
+    "common_dir": "/home/robotis/robotis-replica-lab/cyclo_intelligence/cyclo_brain/sdk/zenoh_ros2_sdk/.git",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "be2c4d4595305a9c282fca09820a8b3bfb8076a3",
+      "refs/remotes/origin/main": "be2c4d4595305a9c282fca09820a8b3bfb8076a3"
+    }
+  },
+  "/home/robotis/robotis-replica-lab/cyclo_intelligence/docker/zenoh_cache/common_interfaces": {
+    "refs": {
+      "refs/heads/jazzy": "a941f14bb318d8d904505ed935ccbb97f24a70a4",
+      "refs/heads/rolling": "832de8e0ff0d2116a92e936e723d4db4022a8e0c",
+      "refs/tags/0.4.0": "5372c3c98a71e05e8c7584e77ffe7b68bd08819c",
+      "refs/tags/0.5.0": "1d80aae3de9b0c03052e13ec04a0c32693b38f61",
+      "refs/tags/0.5.1": "cecbbde3aecc40fa5b4d5df8b30d1a7c33b34891",
+      "refs/tags/0.6.0": "ca33c2610448bd67ab093790aba28f599beb7c43",
+      "refs/tags/0.6.1": "48005a12764015d45bbc4074971590f7a54f3c6b",
+      "refs/tags/0.7.0": "292eb2b1ff871c25baaa4156dfde8fd789be922b",
+      "refs/tags/0.7.1": "30dbc60b45e22f2c88a4c46493388fdad3916845",
+      "refs/tags/0.8.0": "84bfd2d2c87d1610440bb561818fd89f37eefb9b",
+      "refs/tags/0.8.1": "81663c07b93889c3d0afda9b99cd5f1c7c98c1f2",
+      "refs/tags/0.9.0": "213f5da57182766989b49f18b0879dcef16e71b4",
+      "refs/tags/1.0.0": "56bc906deb2f97cee0a62d3470d02b25a0d82db0",
+      "refs/tags/2.0.0": "6cb78e0eb486075ac15e0035d52fef3cda56831d",
+      "refs/tags/2.0.1": "9276ea5664f723e55c0adfafa3c6dede22c4257a",
+      "refs/tags/2.0.2": "482f16aa90c924daed1f3388e9193b7e34ef1f04",
+      "refs/tags/2.0.3": "99b80665fa45815350233b0f1c3b283eaecf63f0",
+      "refs/tags/2.0.4": "0377ea7b95d98457284d0fbfc01bc53f16ca3332",
+      "refs/tags/2.0.5": "6356bc82f3a034f5d2c61c6760df0007a6cadfb0",
+      "refs/tags/2.1.0": "c1c41310c4373a197dcbd1bd65bafc34a55e1255",
+      "refs/tags/2.2.0": "fa4887bdb680ab70f9f6b6bf3ad4db270ae9906a",
+      "refs/tags/2.2.1": "bfe9d70569a945cec5b8b2ec60fd608042f093b3",
+      "refs/tags/2.2.2": "fcd8acb4ebf0ffede7e907d8c95935293f55d935",
+      "refs/tags/2.2.3": "151a3eb000e18dd712777431627b8286d2fd9453",
+      "refs/tags/2.2.4": "969a56b0b59f7f70b5c4561185ea34aaa2b74e1d",
+      "refs/tags/2.3.0": "d08d14194a108f8626fd05292961703df19374aa",
+      "refs/tags/3.0.0": "a3a0dde2ba184b01cdc59a3003728906de3240a9",
+      "refs/tags/4.0.0": "f41462f5dd36f5c3ae28866f18f356423ffb84e4",
+      "refs/tags/4.1.0": "105e8311ccf64252e042bd547b155aa595254847",
+      "refs/tags/4.1.1": "2223a097db94faca67b579ac0ec41bcf0515ef42",
+      "refs/tags/4.2.0": "7a7a0260b8222e0da7a31179b25078491c28544b",
+      "refs/tags/4.2.1": "f3cb4848560e91596e7688e8ac1816828fa460cb",
+      "refs/tags/4.2.2": "60df44894caafa67767da4c71d91f8c5eb7abf38",
+      "refs/tags/4.2.3": "f4eac72f0bbd70f7955a5f709d4a6705eb6ca7e8",
+      "refs/tags/4.2.4": "53761cba9a000902602e7e695cb40de78eadee7f",
+      "refs/tags/4.3.0": "ac27b38f7492f1363532ec01c3114265cc94afa7",
+      "refs/tags/4.4.0": "b7e2ad503e1648468b1dc766c43aac12cc9aee5a",
+      "refs/tags/4.5.0": "980fc1858d104555f6f260e502c5ed96cd6b6e99",
+      "refs/tags/4.6.0": "716ffc2697c42d5d75dab1198cff3b96f47d8673",
+      "refs/tags/4.6.1": "a5bebf2d7a6f8a877cff2201ab641ea18b90c500",
+      "refs/tags/4.7.0": "4bac182a0a582b5e6b784d9fa9f0dabc1aca4d35",
+      "refs/tags/4.8.0": "f78424e45e2b216d2ee518563894d8a63576a84a",
+      "refs/tags/4.9.0": "0ecd0f70791fe200f057b12bfc626beb21bad639",
+      "refs/tags/4.9.1": "c3072dba174f18d41b64fcbbb20bed47a86e9898",
+      "refs/tags/4.9.2": "08434490d3e4abd37ccc5462cdde69b88853b5b8",
+      "refs/tags/5.0.0": "86801a504b97f25a3b6e1c36e42a445500c98f79",
+      "refs/tags/5.0.1": "dc6a22f88519982ead887de0f711aeae37456f78",
+      "refs/tags/5.1.0": "04c024e3d9d58ddb9b4843f903a12c9f2e8695c1",
+      "refs/tags/5.10.0": "aff40b60806abff423db8ad3efb25d3230683ca5",
+      "refs/tags/5.10.1": "0a91a3f88fcaa24364da2392017c174a8fd69b6d",
+      "refs/tags/5.10.2": "64e57f92601d530968f0c88a56a8a820d29f3826",
+      "refs/tags/5.10.3": "7c388a3d7d6780fa320df3bfad3cd5e786a371d0",
+      "refs/tags/5.2.0": "366eea24ffce6c87f8860cbcd27f4863f46ad822",
+      "refs/tags/5.2.1": "ad69eab30975b967b8c840c690ab491b2d6234cd",
+      "refs/tags/5.2.2": "9818d40fe7de21a80fbe6134cd6332742e2508e3",
+      "refs/tags/5.3.0": "0b72b046f41547328172ddec3691c62bdaf2765f",
+      "refs/tags/5.3.1": "91fef14fd0649ddc9859674f05557073ea664bd8",
+      "refs/tags/5.3.2": "47e4bdd0f3ca851cf9695be1e0ced41d8569c9d9",
+      "refs/tags/5.3.3": "d7168edb382ede81412d50a5117fc351e8ac1af9",
+      "refs/tags/5.3.4": "b20f07a4a9c3a70acc3a90c592d75df534db22ac",
+      "refs/tags/5.3.5": "b8539bfd4419fd33612d7b72d7ccf20d7ec9f402",
+      "refs/tags/5.3.6": "137e97dc5ec724b78cdbaa3b89927c3c29f81f02",
+      "refs/tags/5.3.7": "81e2f6baa6eb9ac734d4c174dfd231b54d5fa1ef",
+      "refs/tags/5.3.8": "a941f14bb318d8d904505ed935ccbb97f24a70a4",
+      "refs/tags/5.4.0": "913687132d45b85ec55dbacec729277cf6d8fa14",
+      "refs/tags/5.4.1": "0163014f208bbe840a5c2d23d98dc27fc0d02b2c",
+      "refs/tags/5.4.2": "50cccb2dc164ae10a92c9360524eb169627bd36a",
+      "refs/tags/5.5.0": "c1dd54270bae6c3bfce3324e91379c9a88a24146",
+      "refs/tags/5.5.1": "0134f04711e2b93eff3a4711eed91e3191b526b0",
+      "refs/tags/5.5.2": "681a35c658818e149785e801d2b1b847e6a20daa",
+      "refs/tags/5.5.3": "7532fccbc3538582c6c1d187c5a809a99d8937df",
+      "refs/tags/5.6.0": "706f18d9f22d7d0f2b553198ead9abf667692cd3",
+      "refs/tags/5.7.0": "d23696669f17c2fa666e0030effcccf655645145",
+      "refs/tags/5.8.0": "b975e7d015413589406f29e9c80d8b5de12bb3f5",
+      "refs/tags/5.8.1": "a2ef867438e6d4eed074d6e3668ae45187e7de86",
+      "refs/tags/5.8.2": "e8256c0f37927bd5f0b5ac42a3282e7543a9d034",
+      "refs/tags/5.8.3": "c9002a44bd29fd5e14537a5832134ae22e1102fa",
+      "refs/tags/5.9.0": "a695854970c3d037eb57bd4bca7d20a0e2c24f5f",
+      "refs/tags/5.9.1": "5eba74259823a5b017beb6961927763df6d7c913",
+      "refs/tags/5.9.2": "5efc32faf0a6c72d865188b33c58b4ed277e8e5b",
+      "refs/tags/5.9.3": "6099c3b82abe20da50bf410e8173127ea1d83d30",
+      "refs/tags/5.9.4": "ea081d8a282f08f4df5f93527c3248674aed954b",
+      "refs/tags/release-alpha1": "03b9261254ada16fe4e5002363a8754100dc4793",
+      "refs/tags/release-alpha2": "03b9261254ada16fe4e5002363a8754100dc4793",
+      "refs/tags/release-alpha3": "03b9261254ada16fe4e5002363a8754100dc4793",
+      "refs/tags/release-alpha4": "3eaa4a3bd7e219c0fad21632c1c71a246af794a0",
+      "refs/tags/release-alpha5": "3eaa4a3bd7e219c0fad21632c1c71a246af794a0",
+      "refs/tags/release-alpha6": "aa39b591b1756104dac801fe93d8c5ebb4b7df23",
+      "refs/tags/release-alpha7": "6a78a1d6aceadccc5871311cc49156ef952bb3aa",
+      "refs/tags/release-alpha8": "6a78a1d6aceadccc5871311cc49156ef952bb3aa",
+      "refs/tags/release-beta1": "4872c6e0c479b7cf514dd9550073785ac42dc801",
+      "refs/tags/release-beta2": "474c3dbcd2175d8ce727ad6df5dce3ace4219512",
+      "refs/tags/release-beta3": "db5b97b30662a24d8034b4857af9ffd418d7df62",
+      "refs/tags/release-latest": "db5b97b30662a24d8034b4857af9ffd418d7df62"
+    },
+    "head": "a941f14bb318d8d904505ed935ccbb97f24a70a4",
+    "symbolic": "refs/heads/jazzy",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/ros2/common_interfaces.git"
+    },
+    "common_dir": "/home/robotis/robotis-replica-lab/cyclo_intelligence/docker/zenoh_cache/common_interfaces/.git",
+    "branch_config": {
+      "branch.jazzy.remote": "origin",
+      "branch.jazzy.merge": "refs/heads/jazzy",
+      "branch.rolling.remote": "origin",
+      "branch.rolling.merge": "refs/heads/rolling"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "832de8e0ff0d2116a92e936e723d4db4022a8e0c",
+      "refs/remotes/origin/ardent": "5372c3c98a71e05e8c7584e77ffe7b68bd08819c",
+      "refs/remotes/origin/crystal": "48005a12764015d45bbc4074971590f7a54f3c6b",
+      "refs/remotes/origin/dashing": "30dbc60b45e22f2c88a4c46493388fdad3916845",
+      "refs/remotes/origin/eloquent": "81663c07b93889c3d0afda9b99cd5f1c7c98c1f2",
+      "refs/remotes/origin/foxy": "6356bc82f3a034f5d2c61c6760df0007a6cadfb0",
+      "refs/remotes/origin/galactic": "969a56b0b59f7f70b5c4561185ea34aaa2b74e1d",
+      "refs/remotes/origin/humble": "08434490d3e4abd37ccc5462cdde69b88853b5b8",
+      "refs/remotes/origin/iron": "dc6a22f88519982ead887de0f711aeae37456f78",
+      "refs/remotes/origin/jazzy": "a941f14bb318d8d904505ed935ccbb97f24a70a4",
+      "refs/remotes/origin/kilted": "7532fccbc3538582c6c1d187c5a809a99d8937df",
+      "refs/remotes/origin/lyrical": "ea081d8a282f08f4df5f93527c3248674aed954b",
+      "refs/remotes/origin/master": "50cccb2dc164ae10a92c9360524eb169627bd36a",
+      "refs/remotes/origin/mergify/bp/humble/pr-260": "53761cba9a000902602e7e695cb40de78eadee7f",
+      "refs/remotes/origin/rolling": "832de8e0ff0d2116a92e936e723d4db4022a8e0c"
+    }
+  },
+  "/home/robotis/robotis-replica-lab/cyclo_intelligence/docker/zenoh_cache/rcl_interfaces": {
+    "refs": {
+      "refs/heads/jazzy": "7aa3caf43377ea6ad615bc1040832e2c7566bfbe",
+      "refs/heads/rolling": "56800da135660030bb816c72794afba15fe3a538",
+      "refs/tags/0.4.0": "22340f5828a8ea54675d47bef604d7c51fc9e101",
+      "refs/tags/0.5.0": "d209af6a5d3c631c7059469f4f30983a57d8b950",
+      "refs/tags/0.6.0": "c48d2731548b36b1e8458e37f4f84d187ed8ed65",
+      "refs/tags/0.6.1": "27087f7acfe5497bcfa31979846de0485a292331",
+      "refs/tags/0.6.2": "db6451db43e6b42bb0a171c3b3ea94133e13c976",
+      "refs/tags/0.6.3": "99cb6563761f63eebac2240e737716f51ef71384",
+      "refs/tags/0.7.0": "1189517a0217a2cb9f78e71c2959542429ad9fc0",
+      "refs/tags/0.7.1": "3d6f42575c386543a56c1383eb78e34064151f6a",
+      "refs/tags/0.7.2": "a346bf47c112e74614b4a81c43ad845c0aca5362",
+      "refs/tags/0.7.3": "7e2e6a7578f588e775f4f1f3b5b8500e3fcbb4f0",
+      "refs/tags/0.7.4": "bfa9c43dd7d8cfc5c6fcba8a164d8ef317a386d7",
+      "refs/tags/0.8.0": "93cedce2dacd25fa4f2969d022ccbe3f2903e3fe",
+      "refs/tags/0.9.0": "a3942b9c82be6f569467b480f492f636e67de854",
+      "refs/tags/1.0.0": "48cb91129051a494f3b4b097dccd6c921bb50552",
+      "refs/tags/1.0.1": "0dee9a4caf2865a7f9248ad000c1349205d0de5c",
+      "refs/tags/1.0.2": "09b5ed93a733adb9deddc47f9a4a8c6e9f584667",
+      "refs/tags/1.0.3": "c5d0a20150533a6cb93d5dcbd6e27cea9300aa6e",
+      "refs/tags/1.1.0": "9a44202bbaf76e19fde21da0e90d8afbe89bd263",
+      "refs/tags/1.2.0": "4be87b33fb6aef6ea5ec5a0662c53f923f9fe9be",
+      "refs/tags/1.2.1": "5e01a28f9866a564491480e12d8659a134678741",
+      "refs/tags/1.2.2": "5afc90af2e217f83813935130bdfe74f46aa96bb",
+      "refs/tags/1.2.3": "82776fc9068d1e0cd4af11c2e2700195994b2eb1",
+      "refs/tags/1.3.0": "c0cd6059f50e208631f268c73f5b6cdcb6228ebf",
+      "refs/tags/1.3.1": "35b61e2ec5be26dda919ee6c8b1899af5c629277",
+      "refs/tags/1.4.0": "0aa89223ab92fc028173047a2ba3d987b0f01f71",
+      "refs/tags/1.5.0": "35e511639ca62ec75cffdb64aa514720355dc04b",
+      "refs/tags/1.6.0": "6d28b16a6f74485af03a2c4f043dd568e576c25e",
+      "refs/tags/1.7.0": "f03ee90089b96e9d6aa699019f43f17e1b0ac291",
+      "refs/tags/2.0.0": "fa5d52c30e32d3ab5a85b7fbb36c8a75280e4c9b",
+      "refs/tags/2.0.1": "fbd32f8b8ef90fb9cefdc90d8d2f5b992fd843bb",
+      "refs/tags/2.0.2": "003987ecb81a32802ab27dd6d325b8c6b8b813cc",
+      "refs/tags/2.0.3": "6ec02e7341db2258e1c1a36fb79701c5af5b138e",
+      "refs/tags/2.0.4": "7aa3caf43377ea6ad615bc1040832e2c7566bfbe",
+      "refs/tags/2.1.0": "011c87593e1f8790f5f98b83c753043ccc560e17",
+      "refs/tags/2.2.0": "f6b3741d921ef5414125091b2ccc74b863be3c24",
+      "refs/tags/2.3.0": "df4184ae56b5d5387c34bdef943e0b4c97ac081f",
+      "refs/tags/2.3.1": "970da3793e02aea2bfd91b00ce9e753ace06daa4",
+      "refs/tags/2.3.2": "45871bf69f1e5f281cd8684393b03412fe340aeb",
+      "refs/tags/2.4.0": "3618a420bdd8dd80b341a25247f382e4c8a4c71d",
+      "refs/tags/2.4.1": "0858a6d0f8e4fe274f2a25aba35ab2b17d9a708b",
+      "refs/tags/2.4.2": "1bd7d0b36c79e9e6db6980301f3732fff51ddc50",
+      "refs/tags/2.4.3": "79a773f9fb02dee0de23fb1b08ca4d187b313849",
+      "refs/tags/2.4.4": "84ce04cd8cfe8f36770b3f5a975d0b3c7b611255",
+      "refs/tags/2.4.5": "b90e36e4adf5ed878efa2f365a84798f782618cd",
+      "refs/tags/2.5.0": "f2fc9d095e8dc265955486d85845712c22c4d091",
+      "refs/tags/2.5.1": "ce3f0f268ab5fb50d690be9a967acb7162773048",
+      "refs/tags/2.5.2": "56800da135660030bb816c72794afba15fe3a538",
+      "refs/tags/release-alpha1": "f8b88c697ebe9d4087c5631f3535c8e619f9f0b5",
+      "refs/tags/release-alpha2": "f8b88c697ebe9d4087c5631f3535c8e619f9f0b5",
+      "refs/tags/release-alpha3": "f8b88c697ebe9d4087c5631f3535c8e619f9f0b5",
+      "refs/tags/release-alpha4": "f8b88c697ebe9d4087c5631f3535c8e619f9f0b5",
+      "refs/tags/release-alpha5": "f8b88c697ebe9d4087c5631f3535c8e619f9f0b5",
+      "refs/tags/release-alpha6": "fe16324eb0b2902d9bfef1ddd76c7e62a813f952",
+      "refs/tags/release-alpha7": "7873621a86ba7f192a11e318be46dbce1fd9fbcb",
+      "refs/tags/release-alpha8": "7873621a86ba7f192a11e318be46dbce1fd9fbcb",
+      "refs/tags/release-beta1": "1e6202ab6863e05a8aef69b6f12613665d16485f",
+      "refs/tags/release-beta2": "53cd9455efebf9fc78a23cd7d20d9af2b57688f0",
+      "refs/tags/release-beta3": "e9ba459a27aa11127753625a788576e89dcf385d",
+      "refs/tags/release-latest": "e9ba459a27aa11127753625a788576e89dcf385d"
+    },
+    "head": "7aa3caf43377ea6ad615bc1040832e2c7566bfbe",
+    "symbolic": "refs/heads/jazzy",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/ros2/rcl_interfaces.git"
+    },
+    "common_dir": "/home/robotis/robotis-replica-lab/cyclo_intelligence/docker/zenoh_cache/rcl_interfaces/.git",
+    "branch_config": {
+      "branch.jazzy.remote": "origin",
+      "branch.jazzy.merge": "refs/heads/jazzy",
+      "branch.rolling.remote": "origin",
+      "branch.rolling.merge": "refs/heads/rolling"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "56800da135660030bb816c72794afba15fe3a538",
+      "refs/remotes/origin/ardent": "22340f5828a8ea54675d47bef604d7c51fc9e101",
+      "refs/remotes/origin/bouncy": "d209af6a5d3c631c7059469f4f30983a57d8b950",
+      "refs/remotes/origin/crystal": "99cb6563761f63eebac2240e737716f51ef71384",
+      "refs/remotes/origin/dashing": "bfa9c43dd7d8cfc5c6fcba8a164d8ef317a386d7",
+      "refs/remotes/origin/eloquent": "93cedce2dacd25fa4f2969d022ccbe3f2903e3fe",
+      "refs/remotes/origin/galactic": "c5d0a20150533a6cb93d5dcbd6e27cea9300aa6e",
+      "refs/remotes/origin/humble": "82776fc9068d1e0cd4af11c2e2700195994b2eb1",
+      "refs/remotes/origin/iron": "6d28b16a6f74485af03a2c4f043dd568e576c25e",
+      "refs/remotes/origin/jazzy": "7aa3caf43377ea6ad615bc1040832e2c7566bfbe",
+      "refs/remotes/origin/kilted": "45871bf69f1e5f281cd8684393b03412fe340aeb",
+      "refs/remotes/origin/lyrical": "b90e36e4adf5ed878efa2f365a84798f782618cd",
+      "refs/remotes/origin/master": "f6b3741d921ef5414125091b2ccc74b863be3c24",
+      "refs/remotes/origin/mergify/bp/humble/pr-169": "5e01a28f9866a564491480e12d8659a134678741",
+      "refs/remotes/origin/rolling": "56800da135660030bb816c72794afba15fe3a538"
+    }
+  },
+  "/home/robotis/robotis-replica-lab/backups/transfer-20261229/repository": {
+    "refs": {
+      "refs/heads/main": "994f7e8d295b324854be46e2198448b9148f0e33"
+    },
+    "head": "994f7e8d295b324854be46e2198448b9148f0e33",
+    "symbolic": "refs/heads/main",
+    "shallow": [],
+    "stash": [],
+    "remotes": {},
+    "common_dir": "/home/robotis/robotis-replica-lab/backups/transfer-20261229/repository/.git",
+    "branch_config": {},
+    "remote_refs": {}
+  },
+  "/home/robotis/robotis-replica-lab/lerobot_source": {
+    "refs": {
+      "refs/heads/experiment/1022-production-copy": "9d6fa54849fe527a1583a86ec5d53e75bb401489",
+      "refs/heads/main": "9d6fa54849fe527a1583a86ec5d53e75bb401489",
+      "refs/tags/1.0.0": "0d1ef97facf83a29f1a0af0a9c7706c252d2575a",
+      "refs/tags/1.2.0": "8065dfc1764c0279e314493136979b99c246de9b",
+      "refs/tags/1.2.1": "df9dec129ebe529a3dcb01585ea8c53b2a839e88",
+      "refs/tags/1.2.2": "7af25720c2a687a19e3c3a5b69505c6685c4ee34",
+      "refs/tags/1.3.0": "9c2ac91d9b432d0a7d143eba9b4ebcf611887d85",
+      "refs/tags/1.3.1": "4be3ff7667aa1f168ce3a180b2b4e95dee1b5511",
+      "refs/tags/1.4.0": "e648425e1f724ba61a8060369e200bd3e0f2a877"
+    },
+    "head": "9d6fa54849fe527a1583a86ec5d53e75bb401489",
+    "symbolic": "refs/heads/experiment/1022-production-copy",
+    "shallow": [],
+    "stash": [],
+    "remotes": {},
+    "common_dir": "/home/robotis/robotis-replica-lab/lerobot_source/.git",
+    "branch_config": {
+      "branch.experiment/1022-production-copy.remote": "origin",
+      "branch.experiment/1022-production-copy.merge": "refs/heads/main",
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "9d6fa54849fe527a1583a86ec5d53e75bb401489",
+      "refs/remotes/origin/feature-demo-prep": "180719063af5efd473828ae581f8c8bf559092de",
+      "refs/remotes/origin/main": "9d6fa54849fe527a1583a86ec5d53e75bb401489"
+    }
+  },
+  "/home/robotis/robotis-replica-lab/lerobot_source/cyclo_brain/sdk/zenoh_ros2_sdk": {
+    "refs": {
+      "refs/heads/main": "be2c4d4595305a9c282fca09820a8b3bfb8076a3",
+      "refs/tags/v0.1.2": "f8ff7c65953589f8294c2baf0bf3a67f8923e783",
+      "refs/tags/v0.1.3": "07bdaf1bc4cc15be549da062b0e935c256b561b0",
+      "refs/tags/v0.1.4": "d48294f11737eb3ce3436dea78bc52b4b437b53b",
+      "refs/tags/v0.1.5": "0cde50bd3f77d77df5e41213b08a6813b82f49b0",
+      "refs/tags/v0.1.6": "202da9e7e0018b99a534bda603785d612d7ece3e",
+      "refs/tags/v0.1.7": "e18195b2d473cf128cbe5f167c28bbd4a9cdd5da",
+      "refs/tags/v0.1.8": "be2c4d4595305a9c282fca09820a8b3bfb8076a3"
+    },
+    "head": "be2c4d4595305a9c282fca09820a8b3bfb8076a3",
+    "symbolic": "refs/heads/main",
+    "shallow": [],
+    "stash": [],
+    "remotes": {},
+    "common_dir": "/home/robotis/robotis-replica-lab/lerobot_source/cyclo_brain/sdk/zenoh_ros2_sdk/.git",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "be2c4d4595305a9c282fca09820a8b3bfb8076a3",
+      "refs/remotes/origin/main": "be2c4d4595305a9c282fca09820a8b3bfb8076a3"
+    }
+  },
+  "/home/robotis/robotis-replica-lab/lerobot_source/cyclo_brain/policy/groot/Isaac-GR00T": {
+    "refs": {
+      "refs/heads/main": "e81d02b5c561dfafd0556f2a4a602016e670920c"
+    },
+    "head": "e81d02b5c561dfafd0556f2a4a602016e670920c",
+    "symbolic": "refs/heads/main",
+    "shallow": [],
+    "stash": [],
+    "remotes": {},
+    "common_dir": "/home/robotis/robotis-replica-lab/lerobot_source/cyclo_brain/policy/groot/Isaac-GR00T/.git",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "e81d02b5c561dfafd0556f2a4a602016e670920c",
+      "refs/remotes/origin/main": "e81d02b5c561dfafd0556f2a4a602016e670920c"
+    }
+  },
+  "/home/robotis/robotis-replica-lab/lerobot_source/cyclo_brain/policy/groot/Isaac-GR00T/external_dependencies/SimplerEnv": {
+    "refs": {
+      "refs/heads/main": "8a2d286c926c1371927caa7651a412b4cc331756"
+    },
+    "head": "8a2d286c926c1371927caa7651a412b4cc331756",
+    "symbolic": "refs/heads/main",
+    "shallow": [],
+    "stash": [],
+    "remotes": {},
+    "common_dir": "/home/robotis/robotis-replica-lab/lerobot_source/cyclo_brain/policy/groot/Isaac-GR00T/external_dependencies/SimplerEnv/.git",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "8a2d286c926c1371927caa7651a412b4cc331756",
+      "refs/remotes/origin/main": "8a2d286c926c1371927caa7651a412b4cc331756"
+    }
+  },
+  "/home/robotis/robotis-replica-lab/lerobot_source/cyclo_brain/policy/groot/Isaac-GR00T/external_dependencies/SimplerEnv/ManiSkill2_real2sim": {
+    "refs": {
+      "refs/heads/main": "c2a9e87c186300b694da6f2497dd68d2c347a4b7"
+    },
+    "head": "c2a9e87c186300b694da6f2497dd68d2c347a4b7",
+    "symbolic": "refs/heads/main",
+    "shallow": [],
+    "stash": [],
+    "remotes": {},
+    "common_dir": "/home/robotis/robotis-replica-lab/lerobot_source/cyclo_brain/policy/groot/Isaac-GR00T/external_dependencies/SimplerEnv/ManiSkill2_real2sim/.git",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "c2a9e87c186300b694da6f2497dd68d2c347a4b7",
+      "refs/remotes/origin/main": "c2a9e87c186300b694da6f2497dd68d2c347a4b7"
+    }
+  },
+  "/home/robotis/robotis-replica-lab/lerobot_source/cyclo_brain/policy/groot/Isaac-GR00T/external_dependencies/robocasa-gr1-tabletop-tasks": {
+    "refs": {
+      "refs/heads/main": "4840e671596f93ca03651524b9f72ffb1aadfeff"
+    },
+    "head": "4840e671596f93ca03651524b9f72ffb1aadfeff",
+    "symbolic": "refs/heads/main",
+    "shallow": [],
+    "stash": [],
+    "remotes": {},
+    "common_dir": "/home/robotis/robotis-replica-lab/lerobot_source/cyclo_brain/policy/groot/Isaac-GR00T/external_dependencies/robocasa-gr1-tabletop-tasks/.git",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "4840e671596f93ca03651524b9f72ffb1aadfeff",
+      "refs/remotes/origin/main": "4840e671596f93ca03651524b9f72ffb1aadfeff"
+    }
+  },
+  "/home/robotis/robotis-replica-lab/lerobot_source/cyclo_brain/policy/groot/Isaac-GR00T/external_dependencies/LIBERO": {
+    "refs": {
+      "refs/heads/master": "8f1084e3132a39270c3a13ebe37270a43ece2a01"
+    },
+    "head": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+    "symbolic": "refs/heads/master",
+    "shallow": [],
+    "stash": [],
+    "remotes": {},
+    "common_dir": "/home/robotis/robotis-replica-lab/lerobot_source/cyclo_brain/policy/groot/Isaac-GR00T/external_dependencies/LIBERO/.git",
+    "branch_config": {
+      "branch.master.remote": "origin",
+      "branch.master.merge": "refs/heads/master"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+      "refs/remotes/origin/master": "8f1084e3132a39270c3a13ebe37270a43ece2a01"
+    }
+  },
+  "/home/robotis/robotis-replica-lab/lerobot_source/cyclo_brain/policy/groot/Isaac-GR00T/external_dependencies/robocasa": {
+    "refs": {
+      "refs/heads/main": "d89d481ce9c76da7f179466981676e268aa842e5"
+    },
+    "head": "d89d481ce9c76da7f179466981676e268aa842e5",
+    "symbolic": "refs/heads/main",
+    "shallow": [],
+    "stash": [],
+    "remotes": {},
+    "common_dir": "/home/robotis/robotis-replica-lab/lerobot_source/cyclo_brain/policy/groot/Isaac-GR00T/external_dependencies/robocasa/.git",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "d89d481ce9c76da7f179466981676e268aa842e5",
+      "refs/remotes/origin/main": "d89d481ce9c76da7f179466981676e268aa842e5"
+    }
+  },
+  "/home/robotis/robotis-replica-lab/lerobot_source/cyclo_brain/policy/lerobot/lerobot": {
+    "refs": {},
+    "head": "c8ce413d738da15a2eed2d0832315779ea28cbf9",
+    "symbolic": "",
+    "shallow": [],
+    "stash": [],
+    "remotes": {},
+    "common_dir": "/home/robotis/robotis-replica-lab/lerobot_source/cyclo_brain/policy/lerobot/lerobot/.git",
+    "branch_config": {},
+    "remote_refs": {
+      "refs/remotes/origin/main": "240b4a0314ae0879cdd928c7f4bdc1eee9a01b3b"
+    }
+  },
+  "/home/robotis/robotis-replica-lab/ai_worker": {
+    "refs": {
+      "refs/heads/experiment/1022-production-copy": "463b9079950e133e724069aee92b498baee03bc4",
+      "refs/heads/feature-intelligence": "463b9079950e133e724069aee92b498baee03bc4",
+      "refs/tags/1.0.1": "f62e99658a6fe7764ae1c0eba004b025dd6ad06b",
+      "refs/tags/1.0.2": "9fccc8da9efa3799049fde16b332a27646badc56",
+      "refs/tags/1.0.3": "794a4cde15c9240b45874514069fd86bdd485394",
+      "refs/tags/1.0.5": "cd868d2c73f42b3034d73d71c352b3fe3e2b40d3",
+      "refs/tags/1.0.6": "a7dc2052b27682708f76083f38c1bc6932809d57",
+      "refs/tags/1.0.7": "69663116e20e5b23924954d009319716451f44ab",
+      "refs/tags/1.0.8": "bea0b3e7e737d7f4c0097b4a97b2c17b21035241",
+      "refs/tags/1.0.9": "f0f1dcece07b1aac9ea67faef769e7bc6091765e",
+      "refs/tags/1.1.10": "3a68f473e29af1248e7ecb911d10704fc24efedf",
+      "refs/tags/1.1.11": "3ab0abf8a5e855ddd2d3e246da2687cc2bc6f16f",
+      "refs/tags/1.1.12": "25aa72d46e72b7dfa01aa516aee14a773a1a4667",
+      "refs/tags/1.1.14": "ac74fd5194129d05c63470b1a5d355c8d7ccc3fc",
+      "refs/tags/1.1.16": "b4b2a2e79f2abc84f7c108714a865166312c268d",
+      "refs/tags/1.1.17": "112660e4b39e20149b4ff8f568ac0446cc39f5a9",
+      "refs/tags/1.1.18": "b79d9dcc403eff3d1a7bae576793a34c9fa3e7db",
+      "refs/tags/1.1.19": "1495fc990b0c42d6ef7ae0f7e16d6a4a35253005",
+      "refs/tags/1.1.20": "e6861a90742bc91b727bb650c3c9e4058721a20e",
+      "refs/tags/1.1.21": "7b5ba9990c8ca0e51bbe06737d3b2de051e6789d",
+      "refs/tags/1.1.4": "e2a84ffd8b1f1cb862502922fdc057d12f4da4d4",
+      "refs/tags/1.1.5": "6f7e34bc76f6ead071f83302d9e2653192c98bee",
+      "refs/tags/1.1.6": "088575b13367191bac78521114f671b63c60e2c6",
+      "refs/tags/1.1.7": "a1be629ae692a2df634e268e244647c98fb5f058",
+      "refs/tags/1.1.8": "d8c86d89418f75f83fd557c062b0b5b581f1c7b3",
+      "refs/tags/1.1.9": "ea6e49814d2b1848431ed62208bf26c6ac768f39",
+      "refs/tags/1.2.0": "4a8e54842a7051157ca7d41b2302d462bcbab407",
+      "refs/tags/1.2.1": "873a6ec6cac63b6183364772347f52a631151499",
+      "refs/tags/1.2.2": "1472b7317aa420bc594713ca633882588b0121a4",
+      "refs/tags/1.3.0": "2dd20316f60a96eb5799891ae0a4f65b9b30b7f1",
+      "refs/tags/1.3.1": "4cece888d9d627d22efa49a40b745f5503c94c8e",
+      "refs/tags/1.3.2": "e23efb3e421bd1d6c744045fcbe7e153193f13e0",
+      "refs/tags/2.0.0": "e8c2eacb612e47473cdf03e44bee6d527c00b4f9",
+      "refs/tags/2.0.1": "49c09907ed379541cd4795f80e4de3bde5addd07",
+      "refs/tags/2.0.2": "6961f7e7368329d57ebf2adf0fdba08680a43949",
+      "refs/tags/2.2.0": "01baa2faff866dff5532471806f646dcff7e1b0e",
+      "refs/tags/2.2.1": "a960381bf6aa7488521006792ac387e82d1c7e59",
+      "refs/tags/2.2.2": "a9bd466ba9f1ad762bc20cab307e10d91bee1478",
+      "refs/tags/2.2.4": "e02c883f57fed84e06d0be6728334036cb362acf",
+      "refs/tags/2.2.5": "2e29aae2dee9926691922fc0fa58d97ad88e068f",
+      "refs/tags/2.2.6": "be8ed62384076bd3979ce55b6d5313f435f81475",
+      "refs/tags/2.2.7": "897ef342ff0e1b2ef59d6afbb5195b410d57b85f"
+    },
+    "head": "463b9079950e133e724069aee92b498baee03bc4",
+    "symbolic": "refs/heads/experiment/1022-production-copy",
+    "shallow": [],
+    "stash": [],
+    "remotes": {},
+    "common_dir": "/home/robotis/robotis-replica-lab/ai_worker/.git",
+    "branch_config": {
+      "branch.experiment/1022-production-copy.remote": "origin",
+      "branch.experiment/1022-production-copy.merge": "refs/heads/feature-intelligence",
+      "branch.feature-intelligence.remote": "origin",
+      "branch.feature-intelligence.merge": "refs/heads/feature-intelligence"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "463b9079950e133e724069aee92b498baee03bc4",
+      "refs/remotes/origin/feature-intelligence": "463b9079950e133e724069aee92b498baee03bc4",
+      "refs/remotes/origin/main": "4cece888d9d627d22efa49a40b745f5503c94c8e"
+    }
+  },
+  "/home/robotis/robotis-replica-lab/ai_worker/v_marker_estimation": {
+    "refs": {
+      "refs/heads/feature-pose-debug": "0277821927b2a17054457dac7c7c953fe24005da",
+      "refs/heads/sungho_woo": "0277821927b2a17054457dac7c7c953fe24005da"
+    },
+    "head": "0277821927b2a17054457dac7c7c953fe24005da",
+    "symbolic": "refs/heads/sungho_woo",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/sunghowoo/v_marker_estimation.git"
+    },
+    "common_dir": "/home/robotis/robotis-replica-lab/ai_worker/v_marker_estimation/.git",
+    "branch_config": {
+      "branch.sungho_woo.remote": "origin",
+      "branch.sungho_woo.merge": "refs/heads/sungho_woo"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "0277821927b2a17054457dac7c7c953fe24005da",
+      "refs/remotes/origin/feature-pose-debug": "0277821927b2a17054457dac7c7c953fe24005da",
+      "refs/remotes/origin/sungho_woo": "0277821927b2a17054457dac7c7c953fe24005da"
+    }
+  },
+  "/home/robotis/robotis-replica-lab/ai_worker/ffw_april_head_calibration": {
+    "refs": {
+      "refs/heads/main": "2cde4530b412dbf39ae3c1ae50825e34ccc47dd3"
+    },
+    "head": "2cde4530b412dbf39ae3c1ae50825e34ccc47dd3",
+    "symbolic": "refs/heads/main",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/ROBOTIS-GIT/ffw_april_head_calibration.git"
+    },
+    "common_dir": "/home/robotis/robotis-replica-lab/ai_worker/ffw_april_head_calibration/.git",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "2cde4530b412dbf39ae3c1ae50825e34ccc47dd3",
+      "refs/remotes/origin/main": "2cde4530b412dbf39ae3c1ae50825e34ccc47dd3"
+    }
+  },
+  "/home/robotis/robotis-replica-lab/ai_worker/docker/workspace/docker-novnc": {
+    "refs": {
+      "refs/heads/main": "6c960f69cd58104b4b02f377517d1e4b9cf99a0d"
+    },
+    "head": "6c960f69cd58104b4b02f377517d1e4b9cf99a0d",
+    "symbolic": "refs/heads/main",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/Woojin-Crive/docker-novnc"
+    },
+    "common_dir": "/home/robotis/robotis-replica-lab/ai_worker/docker/workspace/docker-novnc/.git",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "6c960f69cd58104b4b02f377517d1e4b9cf99a0d",
+      "refs/remotes/origin/main": "6c960f69cd58104b4b02f377517d1e4b9cf99a0d",
+      "refs/remotes/origin/master": "aebb0a33b422dc60c3897a72ab74b962e634bae8"
+    }
+  },
+  "/home/robotis/robotis-replica-lab/ai_worker/docker/workspace/right-arm-1022-review/source": {
+    "refs": {},
+    "head": null,
+    "common_dir": "/home/robotis/robotis-replica-lab/ai_worker/docker/workspace/right-arm-1022-review/source/.git",
+    "branch_config": {},
+    "remote_refs": {}
+  },
+  "/home/robotis/robotis-replica-lab/sw_tuning": {
+    "refs": {
+      "refs/heads/main": "9805ddf72bce5318ad2c4b5e71fcea933431ac1c"
+    },
+    "head": "9805ddf72bce5318ad2c4b5e71fcea933431ac1c",
+    "symbolic": "refs/heads/main",
+    "shallow": [
+      "9805ddf72bce5318ad2c4b5e71fcea933431ac1c"
+    ],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/YWhero/sw_tuning"
+    },
+    "common_dir": "/home/robotis/robotis-replica-lab/sw_tuning/.git",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "9805ddf72bce5318ad2c4b5e71fcea933431ac1c",
+      "refs/remotes/origin/main": "9805ddf72bce5318ad2c4b5e71fcea933431ac1c"
+    }
+  },
+  "/home/robotis/roboworld/visionpro_ai_worker": {
+    "refs": {},
+    "head": null,
+    "common_dir": "/home/robotis/roboworld/visionpro_ai_worker/.git",
+    "branch_config": {},
+    "remote_refs": {}
+  },
+  "/home/robotis/roboworld/visionpro_ai_worker/PAPRLE(legacy)": {
+    "refs": {
+      "refs/heads/main": "269a258210046bf01b9236f0b6631a6165e097c4"
+    },
+    "head": "269a258210046bf01b9236f0b6631a6165e097c4",
+    "symbolic": "refs/heads/main",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/Junha02/PAPRLE_TEST.git",
+      "upstream": "https://github.com/uiuckimlab/PAPRLE.git"
+    },
+    "common_dir": "/home/robotis/roboworld/visionpro_ai_worker/PAPRLE(legacy)/.git",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/main": "269a258210046bf01b9236f0b6631a6165e097c4",
+      "refs/remotes/upstream/HEAD": "c6ff4ce95675b1d35d8e4e523f7a061000dc4548",
+      "refs/remotes/upstream/main": "c6ff4ce95675b1d35d8e4e523f7a061000dc4548"
+    }
+  },
+  "/home/robotis/roboworld/visionpro_ai_worker/docker/workspace/PAPRLE": {
+    "refs": {
+      "refs/heads/main": "269a258210046bf01b9236f0b6631a6165e097c4"
+    },
+    "head": "269a258210046bf01b9236f0b6631a6165e097c4",
+    "symbolic": "refs/heads/main",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/Junha02/PAPRLE_TEST.git",
+      "upstream": "https://github.com/uiuckimlab/PAPRLE.git"
+    },
+    "common_dir": "/home/robotis/roboworld/visionpro_ai_worker/docker/workspace/PAPRLE/.git",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/main": "269a258210046bf01b9236f0b6631a6165e097c4",
+      "refs/remotes/upstream/HEAD": "c6ff4ce95675b1d35d8e4e523f7a061000dc4548",
+      "refs/remotes/upstream/main": "c6ff4ce95675b1d35d8e4e523f7a061000dc4548"
+    }
+  },
+  "/home/robotis/sg2-ttg-validation-20261230/sources/cyclo_intelligence": {
+    "refs": {
+      "refs/heads/feature-add-ttg": "d3ee6b9e5d1745803e3e4679381c2b5461ae7346"
+    },
+    "head": "d3ee6b9e5d1745803e3e4679381c2b5461ae7346",
+    "symbolic": "refs/heads/feature-add-ttg",
+    "shallow": [
+      "d3ee6b9e5d1745803e3e4679381c2b5461ae7346"
+    ],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/YWhero/cyclo_intelligence.git"
+    },
+    "common_dir": "/home/robotis/sg2-ttg-validation-20261230/sources/cyclo_intelligence/.git",
+    "branch_config": {
+      "branch.feature-add-ttg.remote": "origin",
+      "branch.feature-add-ttg.merge": "refs/heads/feature-add-ttg"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/feature-add-ttg": "d3ee6b9e5d1745803e3e4679381c2b5461ae7346"
+    }
+  },
+  "/home/robotis/sg2-ttg-validation-20261230/sources/cyclo_intelligence/cyclo_brain/sdk/zenoh_ros2_sdk": {
+    "refs": {
+      "refs/heads/main": "be2c4d4595305a9c282fca09820a8b3bfb8076a3",
+      "refs/tags/v0.1.2": "f8ff7c65953589f8294c2baf0bf3a67f8923e783",
+      "refs/tags/v0.1.3": "07bdaf1bc4cc15be549da062b0e935c256b561b0",
+      "refs/tags/v0.1.4": "d48294f11737eb3ce3436dea78bc52b4b437b53b",
+      "refs/tags/v0.1.5": "0cde50bd3f77d77df5e41213b08a6813b82f49b0",
+      "refs/tags/v0.1.6": "202da9e7e0018b99a534bda603785d612d7ece3e",
+      "refs/tags/v0.1.7": "e18195b2d473cf128cbe5f167c28bbd4a9cdd5da",
+      "refs/tags/v0.1.8": "be2c4d4595305a9c282fca09820a8b3bfb8076a3"
+    },
+    "head": "be2c4d4595305a9c282fca09820a8b3bfb8076a3",
+    "symbolic": "",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/ROBOTIS-GIT/zenoh_ros2_sdk.git"
+    },
+    "common_dir": "/home/robotis/sg2-ttg-validation-20261230/sources/cyclo_intelligence/cyclo_brain/sdk/zenoh_ros2_sdk/.git",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "be2c4d4595305a9c282fca09820a8b3bfb8076a3",
+      "refs/remotes/origin/main": "be2c4d4595305a9c282fca09820a8b3bfb8076a3"
+    }
+  },
+  "/home/robotis/sg2-ttg-validation-20261230/sources/cyclo_intelligence/cyclo_brain/policy/groot/Isaac-GR00T": {
+    "refs": {
+      "refs/heads/main": "e81d02b5c561dfafd0556f2a4a602016e670920c"
+    },
+    "head": "e81d02b5c561dfafd0556f2a4a602016e670920c",
+    "symbolic": "",
+    "shallow": [
+      "e81d02b5c561dfafd0556f2a4a602016e670920c"
+    ],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/ROBOTIS-GIT/Isaac-GR00T-n1.7.git"
+    },
+    "common_dir": "/home/robotis/sg2-ttg-validation-20261230/sources/cyclo_intelligence/.git/modules/cyclo_brain/policy/groot/Isaac-GR00T",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "e81d02b5c561dfafd0556f2a4a602016e670920c",
+      "refs/remotes/origin/main": "e81d02b5c561dfafd0556f2a4a602016e670920c"
+    }
+  },
+  "/home/robotis/sg2-ttg-validation-20261230/sources/ai_worker": {
+    "refs": {
+      "refs/heads/main": "255571ba47e4527906af918660a6d3ab454ea5c6"
+    },
+    "head": "255571ba47e4527906af918660a6d3ab454ea5c6",
+    "symbolic": "refs/heads/main",
+    "shallow": [
+      "255571ba47e4527906af918660a6d3ab454ea5c6"
+    ],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/ROBOTIS-GIT/ai_worker.git"
+    },
+    "common_dir": "/home/robotis/sg2-ttg-validation-20261230/sources/ai_worker/.git",
+    "branch_config": {
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "255571ba47e4527906af918660a6d3ab454ea5c6",
+      "refs/remotes/origin/main": "255571ba47e4527906af918660a6d3ab454ea5c6"
+    }
+  },
+  "/home/robotis/zenoh_ros2_sdk": {
+    "refs": {
+      "refs/heads/feature-discovery": "1234373f7c1a1c5fba41680c53e9d306cf910990",
+      "refs/heads/main": "e18195b2d473cf128cbe5f167c28bbd4a9cdd5da",
+      "refs/tags/v0.1.2": "f8ff7c65953589f8294c2baf0bf3a67f8923e783",
+      "refs/tags/v0.1.3": "07bdaf1bc4cc15be549da062b0e935c256b561b0",
+      "refs/tags/v0.1.4": "d48294f11737eb3ce3436dea78bc52b4b437b53b",
+      "refs/tags/v0.1.5": "0cde50bd3f77d77df5e41213b08a6813b82f49b0",
+      "refs/tags/v0.1.6": "202da9e7e0018b99a534bda603785d612d7ece3e",
+      "refs/tags/v0.1.7": "e18195b2d473cf128cbe5f167c28bbd4a9cdd5da",
+      "refs/tags/v0.1.8": "be2c4d4595305a9c282fca09820a8b3bfb8076a3"
+    },
+    "head": "e18195b2d473cf128cbe5f167c28bbd4a9cdd5da",
+    "symbolic": "refs/heads/main",
+    "shallow": [],
+    "stash": [],
+    "remotes": {
+      "origin": "https://github.com/ROBOTIS-GIT/zenoh_ros2_sdk.git"
+    },
+    "common_dir": "/home/robotis/zenoh_ros2_sdk/.git",
+    "branch_config": {
+      "branch.feature-discovery.remote": "origin",
+      "branch.feature-discovery.merge": "refs/heads/feature-discovery",
+      "branch.main.remote": "origin",
+      "branch.main.merge": "refs/heads/main"
+    },
+    "remote_refs": {
+      "refs/remotes/origin/HEAD": "be2c4d4595305a9c282fca09820a8b3bfb8076a3",
+      "refs/remotes/origin/feature-discovery": "1234373f7c1a1c5fba41680c53e9d306cf910990",
+      "refs/remotes/origin/feature-service-hash": "d6f7b82cb922732daaf96ee740cb1970d79a1f0b",
+      "refs/remotes/origin/main": "be2c4d4595305a9c282fca09820a8b3bfb8076a3"
+    }
+  }
+}

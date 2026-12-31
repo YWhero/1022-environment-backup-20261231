@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4" main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+    <Sequence name="GlobalMission">
+      <MissionStep
+        name="Step_1_papercore_1"
+        waypoint_id="Waypoint_1_226e2ac4"
+        label="papercore_1"
+        local_bt="locals/waypoint_1_2/main.xml"
+        x="-2.676681"
+        y="1.812106"
+        yaw="-0.305843"/>
+      <MissionStep
+        name="Step_2_bin_1"
+        waypoint_id="Waypoint_3_a2784a0c"
+        label="bin_1"
+        local_bt="locals/waypoint_3_2/main.xml"
+        x="-0.272831"
+        y="2.184582"
+        yaw="-0.298657"/>
+      <MissionStep
+        name="Step_3_basket_1"
+        waypoint_id="Waypoint_4_cf288f00"
+        label="basket_1"
+        local_bt="locals/waypoint_4/main.xml"
+        x="-0.316265"
+        y="1.251425"
+        yaw="-0.247975"/>
+      <MissionStep
+        name="Step_4_papertowel_approach"
+        waypoint_id="Waypoint_5_8e5f180b"
+        label="papertowel_approach"
+        local_bt="locals/waypoint_5/main.xml"
+        x="-2.710000"
+        y="0.420000"
+        yaw="-0.296157"/>
+      <MissionStep
+        name="Step_5_papertowel_1"
+        waypoint_id="Waypoint_2_42bd92e5"
+        label="papertowel_1"
+        local_bt="locals/waypoint_2/main.xml"
+        x="-2.789159"
+        y="1.825789"
+        yaw="-0.296157"/>
+    </Sequence>
+  </BehaviorTree>
+</root>

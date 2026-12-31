@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root BTCPP_format="4" main_tree_to_execute="MainTree">
+  <BehaviorTree ID="MainTree">
+    <Sequence name="Dispose Core">
+      <JointControl name="Docking Pose"
+        command_only_gripper="gripper_l_joint1, gripper_r_joint1"
+        enable_head="true"
+        head_positions="0.8298836062459247, -2.0694557179012918e-13"
+        enable_arms="true"
+        left_joint_names="arm_l_joint1, arm_l_joint2, arm_l_joint3, arm_l_joint4, arm_l_joint5, arm_l_joint6, arm_l_joint7, gripper_l_joint1"
+        left_positions="0.8972709028889518, 0, -0.05366535912618673, -2.56172394731921, 0.022985743368473904, 0.4601702679158816, 0.05745365330268741, 0"
+        right_joint_names="arm_r_joint1, arm_r_joint2, arm_r_joint3, arm_r_joint4, arm_r_joint5, arm_r_joint6, arm_r_joint7, gripper_r_joint1"
+        right_positions="0.8972469344391412, 0, 0.053641390676376015, -2.5617359315441153, -0.02299772759337926, 0.46014629946607094, -0.057412282535232735, 1.0906603401866908"
+        enable_lift="true"
+        lift_position="-0.12158000000000001"
+        duration="2.0"/>
+      <VisionDock target="recycling_bin" name="Vision Docking" timeout="60.0"/>
+      <Sequence name="Core Disposal">
+        <JointControl name="Extend Arm"
+          command_only_gripper="gripper_r_joint1"
+          enable_head="false"
+          head_positions="0.8298836062459247, -2.0694557179012918e-13"
+          enable_arms="true"
+          left_joint_names=""
+          left_positions=""
+          right_joint_names="arm_r_joint1, arm_r_joint2, arm_r_joint3, arm_r_joint4, arm_r_joint5, arm_r_joint6, arm_r_joint7, gripper_r_joint1"
+          right_positions="-0.4279806398200939, 0, 0.3834712285215996, -0.9648739155800683, 0.003055977350865926, 0.4049589437769039, 0.33133847654453535, 1"
+          enable_lift="false"
+          lift_position="-0.12158000000000001"
+          duration="2.0"/>
+        <JointControl name="Release Core"
+          command_only_gripper="gripper_r_joint1"
+          enable_head="false"
+          head_positions="0.0, 0.0"
+          enable_arms="true"
+          left_joint_names=""
+          left_positions=""
+          right_joint_names="arm_r_joint1, arm_r_joint2, arm_r_joint3, arm_r_joint4, arm_r_joint5, arm_r_joint6, arm_r_joint7, gripper_r_joint1"
+          right_positions="-0.4279806398200939, 0, 0.38348321274650493, -0.9648739155800683, 0.003055977350865926, 0.4049589437769039, 0.33133847654453535, 0"
+          enable_lift="false"
+          lift_position="0.0"
+          duration="2.0"/>
+        <JointControl name="Reset Pose"
+          command_only_gripper="gripper_l_joint1, gripper_r_joint1"
+          enable_head="true"
+          head_positions="0.8298836062459247, -2.0694557179012918e-13"
+          enable_arms="true"
+          left_joint_names="arm_l_joint1, arm_l_joint2, arm_l_joint3, arm_l_joint4, arm_l_joint5, arm_l_joint6, arm_l_joint7, gripper_l_joint1"
+          left_positions="0.539937268885935, 0, -0.05366535912618673, -2.56172394731921, 0.022985743368473904, 0.4601582836909763, 0.05745365330268741, 0.0015339807878856412"
+          right_joint_names="arm_r_joint1, arm_r_joint2, arm_r_joint3, arm_r_joint4, arm_r_joint5, arm_r_joint6, arm_r_joint7, gripper_r_joint1"
+          right_positions="0.539937268885935, 0, 0.05365337490128137, -2.56172394731921, -0.022985743368473904, 0.4601702679158816, -0.057463995994551084, 0"
+          enable_lift="true"
+          lift_position="-0.12158000000000001"
+          duration="2.0"/>
+        <BaseMove name="Retreat"
+          direction="backward"
+          distance_m="0.10"
+          speed_mps="0.05"
+          timeout_sec="10.0"/>
+        <WaitForFreshScan name="Refresh Scan"/>
+      </Sequence>
+    </Sequence>
+  </BehaviorTree>
+</root>
