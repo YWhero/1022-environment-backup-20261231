@@ -196,7 +196,11 @@
     "head": null,
     "common_dir": "/home/robotis/ai_worker/docker/workspace/right-arm-1022-review/source/.git",
     "branch_config": {},
-    "remote_refs": {}
+    "remote_refs": {},
+    "symbolic": "refs/heads/master",
+    "stash": [],
+    "shallow": [],
+    "remotes": {}
   },
   "/home/robotis/cyclo-docking-validation/cyclo_intelligence": {
     "refs": {
@@ -1218,7 +1222,13 @@
     "head": null,
     "common_dir": "/home/robotis/robotis-replica-lab/ai_worker/docker/workspace/right-arm-1022-review/source/.git",
     "branch_config": {},
-    "remote_refs": {}
+    "remote_refs": {},
+    "symbolic": "refs/heads/master",
+    "stash": [],
+    "shallow": [],
+    "remotes": {
+      "origin": "origin"
+    }
   },
   "/home/robotis/robotis-replica-lab/sw_tuning": {
     "refs": {
@@ -1248,7 +1258,11 @@
     "head": null,
     "common_dir": "/home/robotis/roboworld/visionpro_ai_worker/.git",
     "branch_config": {},
-    "remote_refs": {}
+    "remote_refs": {},
+    "symbolic": "refs/heads/master",
+    "stash": [],
+    "shallow": [],
+    "remotes": {}
   },
   "/home/robotis/roboworld/visionpro_ai_worker/PAPRLE(legacy)": {
     "refs": {

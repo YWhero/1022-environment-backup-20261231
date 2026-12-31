@@ -96,3 +96,15 @@
 | Task_refilling_dispenser_rl_teleop_MCAP | — | `/home/robotis/cyclo_intelligence/docker/workspace/rosbag2/Task_refilling_dispenser_rl_teleop_MCAP`<br>`/mnt/ssd/robotis-main-lab-models/bottle-rl/rosbag2/Task_refilling_dispenser_rl_teleop_MCAP` |
 | Task_refilling_dispenser_rl_teleop_MCAP_lerobot_v21 | — | `/home/robotis/cyclo_intelligence/docker/workspace/lerobot/data_epoch_0010/Task_refilling_dispenser_rl_teleop_MCAP_lerobot_v21`<br>`/mnt/ssd/robotis-main-lab-models/bottle-rl/lerobot/data_epoch_0010/Task_refilling_dispenser_rl_teleop_MCAP_lerobot_v21` |
 | Task_second_bottle_MCAP_lerobot_v21 | — | `/home/robotis/cyclo_intelligence/docker/workspace/lerobot/data_epoch_0005/Task_second_bottle_MCAP_lerobot_v21`<br>`/home/robotis/cyclo_intelligence/docker/workspace/lerobot/data_epoch_0006/Task_second_bottle_MCAP_lerobot_v21`<br>`/home/robotis/cyclo_intelligence/docker/workspace/lerobot/data_epoch_0007/Task_second_bottle_MCAP_lerobot_v21`<br>`/mnt/ssd/robotis-main-lab-models/bottle-rl/lerobot/data_epoch_0005/Task_second_bottle_MCAP_lerobot_v21`<br>`/mnt/ssd/robotis-main-lab-models/bottle-rl/lerobot/data_epoch_0006/Task_second_bottle_MCAP_lerobot_v21`<br>`/mnt/ssd/robotis-main-lab-models/bottle-rl/lerobot/data_epoch_0007/Task_second_bottle_MCAP_lerobot_v21` |
+
+
+## 물병 RL 실험
+
+| 종류 | 1022에서 확인한 원본 위치 |
+| --- | --- |
+| RL 토큰 인코더, actor·critic, 체크포인트와 리플레이 번들 | `/mnt/ssd/robotis-main-lab-models/bottle-rl/checkpoint/` |
+| 학습용 데이터와 전처리 산출물 | `/mnt/ssd/robotis-main-lab-models/bottle-rl/dataset/` |
+| LeRobot 변환본 | `/mnt/ssd/robotis-main-lab-models/bottle-rl/lerobot/` |
+| 원본 ROS 2 녹화 | `/mnt/ssd/robotis-main-lab-models/bottle-rl/rosbag2/` |
+
+SSD에 보관하던 학습 요청과 시드 선택 파일 57개는 원래 경로로 복원할 수 있습니다. 모델·리플레이 매니페스트와 Stage 1 실행 기록에서 추출한 설정은 [실행별 설정 색인](inventory/rl-run-settings.json.gz)에 원본 JSON 경로별로 정리했습니다. 로컬 전용 산출물은 위 SSD 위치에서 확보해야 합니다.

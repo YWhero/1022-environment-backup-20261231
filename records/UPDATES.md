@@ -2,6 +2,13 @@
 
 KST는 수집 시각이다. 변경 기록 본문의 시각은 작업 시각, 도킹 디렉터리명의 Z 시각은 UTC다. 진단에 표시된 오류는 관측된 증상이다. 원인·해결 여부는 후속 변경 기록과 검증 결과를 따른다.
 
+## 변경 기록 · 2026-12-31 KST [실험 UI 접속] Cyclo feature-demo-prep 1807190 복제 환경. README.txt에 새 실험망 노트북에서 SSH 로그인과 동시에 로컬 127.0.0.1:27080을 1022의 127.0.0.1:17080으로 전달하는 명령을 추가했다. lab의 start와 ui 출력에 노트북 주소를 표시하며 ui는 로그인 명령도 출력한다. 기존 SSH 포워딩과 UI를 사용한다. ./lab ui 실행, 문서와 CLI의 SSH 명령 일치 및 ssh -G의 로컬 포워딩 설정, 1022에서 UI와 /api/health HTTP 200 및 노트북 Origin으로 ROS WebSocket 101을 확인했다. 새 노트북에서의 SSH 로그인과 브라우저 표시는 현장 확인 대상이다.
+
+2026-12-31T18:59:34+09:00
+
+
+2026-12-31T18:54:29+09:00 [페이퍼타월] 1022 인계 정리. Cyclo feature-demo-prep 180719063af5 및 LeRobot 보조 소스 main 9d6fa54849fe 기준. 호스트 cyclo_intelligence/orchestrator/ui/replica-build/static/js 및 static/css에서 현재 manifest/entrypoints와 고지에 속하지 않는 옛 정적 자산 136개(152028824 bytes), lerobot_source/orchestrator/ui/node_modules(606908416 allocated bytes) 정리. 개별 파일 목록은 ~/Documents/1222_mission-cleanup-review-20261231/generated-files.tsv. 현재 index·manifest·모든 현행 자산/고지와 보조 package.json·package-lock.json의 정리 전후 SHA256 일치 확인. 배포 호스트 소스만 변경, 기존 Docker 이미지·실기체 실행·기록·모델 및 12/29 복원본은 보존.
+
 ## 도킹 진단 · 20261231T051536.471696Z_target_papercore_f0c555
 
 2026-12-31T14:16:05+09:00
@@ -333,7 +340,7 @@ table_back_corner: Inconsistent fixture edge direction
 
 [2026-12-28 14:42 KST] 실험 Cyclo 물병 RLT 및 RL Canvas 복구
 기준: 운영 cyclo_intelligence_feature_demo 작업 트리(HEAD 1807190) 및 실제 운영 컨테이너 마운트. 실험 GR00T 이미지는 원본 1.3.5-arm64 53개 레이어에 실험 스냅샷 1개를 추가한 기존 버전.
-- compose.private.json, runtime/groot_best.py, runtime/update_replica.py, cyclo_intelligence/docker/huggingface/hub/models--REDACTED--Cosmos-Reason2-2B/ (읽기 전용 하위 마운트용 빈 디렉터리). 원본 모델 /mnt/ssd/cyclo_intelligence/docker/workspace/model/groot 아래 RobotisSW/refilling_dispenser_tr_60k, RobotisSW/refilling_dispenser_tuned_60k, RobotisSW/refilling_dispenser_sep_ins_60k, refilling_bottles_30k, refilling_bottles_tuned_30k만 Cyclo/GR00T에 읽기 전용 연결. GR00T 학습용 /huggingface_hub에도 동일 Cosmos 스냅샷 연결.
+- compose.private.json, runtime/groot_best.py, runtime/update_replica.py, cyclo_intelligence/docker/huggingface/hub/models--nvidia--Cosmos-Reason2-2B/ (읽기 전용 하위 마운트용 빈 디렉터리). 원본 모델 /mnt/ssd/cyclo_intelligence/docker/workspace/model/groot 아래 RobotisSW/refilling_dispenser_tr_60k, RobotisSW/refilling_dispenser_tuned_60k, RobotisSW/refilling_dispenser_sep_ins_60k, refilling_bottles_30k, refilling_bottles_tuned_30k만 Cyclo/GR00T에 읽기 전용 연결. GR00T 학습용 /huggingface_hub에도 동일 Cosmos 스냅샷 연결.
 - /mnt/ssd/robotis-main-lab-models/bottle-rl 아래 checkpoint, dataset/autonomy_capture, dataset/risk_annotations, dataset/risk_guard, lerobot, rosbag2. 원본 체크포인트/annotation은 feature_demo의 실제 /workspace, 데이터는 원본의 별도 SSD 마운트에서 복사. 개인 사본 약 40 GiB. 기존 실험의 비어 있던 rosbag2/lerobot 및 autonomy_capture 디렉터리에만 대체 마운트. 운영 경로 쓰기 없음.
 - cyclo_intelligence/docker/workspace/bt/trees/refilling_bottles_mlp_2.xml, refilling_bottles_mlp_sep.xml, refilling_bottles_sep.xml 추가. 물병 트리 10개가 원본과 바이트 일치.
 - runtime/control.py, runtime/bottle_jobs.py, cyclo_intelligence/docker/supervisor_api/replica_bottle_job.py, cyclo_intelligence/docker/supervisor_api/rl_playground.py. 원본 Stage 1/2, replay, validate, risk 및 LeRobot 데이터 편집/변환을 전용 Unix 소켓에 연결. 고정 CLI, 실험 이미지 ID, 데이터별 쓰기 범위, 1000:1000, 외부 네트워크 없는 일회성 프로세스. 원본 CLI의 진행 출력·종료 코드와 중단 경로 전달. 이미지 내 실제 편집 인터프리터 /opt/venv/bin/python 사용.

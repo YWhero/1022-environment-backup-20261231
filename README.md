@@ -7,12 +7,13 @@
 | 운영·실험 Nav2, 지도, bringup, 미션 | [운영 설정](settings/production/) · [실험 설정](settings/experiment/) |
 | Zenoh, Netplan, NetworkManager, 카메라, 센서 | [통신](settings/network/) · [ZED 보정](settings/camera/) · [udev](settings/devices/) |
 | 문제 원인, 시도한 조치, 최적화와 결과 | [실험 변경일지](records/CHANGELOG.lab.txt) · [현장 작업 보고](records/1022_work_report_20260928_20261030.md) · [페이퍼타월 미션 보고](records/REPORT.md) |
+| 복제한 물병 RL, 실험 브랜치, 이관본의 복원 검증 | [실험 백업 대조 결과](records/REPLICA_BACKUP_AUDIT.md) |
 | 모델·데이터셋 저장 위치 | [원격 저장소와 로컬 경로](MODEL_DATASET_LOCATIONS.md) |
 | 작업 디렉터리별 로컬 브랜치와 원본 커밋 | [Git 목록](repositories.json) |
 
 ## 복원
 
-작업 디렉터리 50개에 있는 로컬 브랜치 58개를 경로별로 기록했습니다. 같은 이름의 브랜치가 여러 복제본에 있으면 각각 집계합니다. 파일 색인에는 51,050개 경로가 있습니다. 백업을 내려받은 뒤 Python 3.9 이상과 Git이 있는 시스템에서 실행합니다.
+작업 디렉터리 50개에 있는 로컬 브랜치 58개를 경로별로 기록했습니다. 같은 이름의 브랜치가 여러 복제본에 있으면 각각 집계합니다. 파일 색인에는 52,174개 경로가 있습니다. 백업을 내려받은 뒤 Python 3.9 이상과 Git이 있는 시스템에서 실행합니다.
 
 ```bash
 python3 restore.py --verify

@@ -131,7 +131,7 @@ services:
 
     privileged: true
     restart: unless-stopped
-    runtime: REDACTED
+    runtime: nvidia
     healthcheck:
       test:
         [
@@ -146,7 +146,7 @@ services:
       resources:
         reservations:
           devices:
-            - driver: REDACTED
+            - driver: nvidia
               capabilities: [gpu]
 
   # ============================================================
@@ -246,7 +246,7 @@ services:
     # Policy containers are started on demand by the UI/supervisor API.
     # Do not auto-start them on host boot.
     restart: "no"
-    runtime: REDACTED
+    runtime: nvidia
     healthcheck:
       test:
         [
@@ -261,7 +261,7 @@ services:
       resources:
         reservations:
           devices:
-            - driver: REDACTED
+            - driver: nvidia
               capabilities: [gpu]
 
   # ============================================================
@@ -473,7 +473,7 @@ services:
     # Policy containers are started on demand by the UI/supervisor API.
     # Do not auto-start them on host boot.
     restart: "no"
-    runtime: REDACTED
+    runtime: nvidia
     healthcheck:
       test:
         [
@@ -488,7 +488,7 @@ services:
       resources:
         reservations:
           devices:
-            - driver: REDACTED
+            - driver: nvidia
               capabilities: [gpu]
 
 
@@ -519,12 +519,12 @@ services:
     shm_size: 2gb
     init: true
     restart: "no"
-    runtime: REDACTED
+    runtime: nvidia
     deploy:
       resources:
         reservations:
           devices:
-            - driver: REDACTED
+            - driver: nvidia
               device_ids: ["${QWEN_GPU_DEVICE:-0}"]
               capabilities: [gpu]
 
@@ -550,11 +550,11 @@ services:
     shm_size: 1gb
     init: true
     restart: "no"
-    runtime: REDACTED
+    runtime: nvidia
     deploy:
       resources:
         reservations:
           devices:
-            - driver: REDACTED
+            - driver: nvidia
               device_ids: ["${SAM2_GPU_DEVICE:-0}"]
               capabilities: [gpu]

@@ -106,9 +106,10 @@ def run(args, dest):
         def selected(path):
             path=path.strip('/')
             return not prefix or path==prefix or path.startswith(prefix+'/')
-        for path in inventory('directories'):
-            if selected(path):
-                safe(dest,path).mkdir(parents=True,exist_ok=True)
+        directories = {path: mode for path, mode in inventory('directories').items()
+                       if selected(path)}
+        for path in directories:
+            safe(dest,path).mkdir(parents=True,exist_ok=True)
         links=[]
         for path,(sha,mode,timestamp) in files.items():
             if not selected(path):
@@ -123,7 +124,7 @@ def run(args, dest):
             if timestamp:
                 os.utime(out,ns=(timestamp,timestamp))
         for path, info in repos.items():
-            if not selected(path) or not info.get('head'):
+            if not selected(path):
                 continue
             r=safe(dest,path.lstrip('/'))
             subprocess.run(['git','init','-q',str(r)],check=True)
@@ -139,7 +140,7 @@ def run(args, dest):
             set_refs(r,info.get('remote_refs',{}))
             for name,value in info.get('branch_config',{}).items():
                 git(r,'config',name,value)
-            if not info['symbolic']:
+            if not info['symbolic'] and info.get('head'):
                 git(r,'update-ref','--no-deref','HEAD',info['head'])
             set_refs(r,{'refs/replace/'+old:new for old,new in replacements.get(path,{}).items()})
             entries=[]
@@ -159,6 +160,9 @@ def run(args, dest):
             if os.path.lexists(out):
                 raise ValueError('Unexpected symlink collision '+str(out))
             out.symlink_to(os.fsdecode(target))
+        # Apply recorded permissions after the files and Git indexes have been written.
+        for path in sorted(directories, key=lambda name: name.count('/'), reverse=True):
+            safe(dest,path).chmod(directories[path] & 0o777)
         print('Restored to',dest)
     finally:
         db.close()
